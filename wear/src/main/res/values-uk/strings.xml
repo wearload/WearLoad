@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">WearLoad</string>
+
+    <!-- MainActivity + -->
+    <string name="phone_not_connected">Телефон не підключено</string>
+    <string name="connection_error">Помилка з\'єднання: %1$s</string>
+    <string name="permission_granted">Надано</string>
+    <string name="permission_not_granted">Не надано</string>
+    <string name="permission_status">Дозвіл: %1$s</string>
+    <string name="version_info">Версія: %1$s (%2$d)</string>
+    <string name="about_app">Про додаток</string>
+    <string name="confirm_install">Підтвердити встановлення</string>
+    <string name="permission_dump_status">Дозвіл DUMP: %1$s</string>
+
+    <!-- WearFileReceiverService + -->
+    <string name="wear_service_message_received">Повідомлення отримано: %1$s</string>
+    <string name="wear_service_sync_started">Починаю повну синхронізацію додатків.</string>
+    <string name="wear_service_error_getting_app_list">Помилка отримання списку додатків: %1$s</string>
+    <string name="wear_service_registry_sent">Реєстр з %1$d додатків надіслано.</string>
+    <string name="wear_service_error_sending_registry">Помилка надсилання реєстру: %1$s</string>
+    <string name="wear_service_error_apk_not_found">Помилка: APK не знайдено в DataItem.</string>
+    <string name="wear_service_error_package_name_not_found">Помилка: Назву пакету не знайдено в DataItem.</string>
+    <string name="wear_service_files_received">Отримано %1$d файлів для %2$s. Починаю встановлення…</string>
+    <string name="wear_service_error_file_not_found">Помилка: Файл apk_%1$d, його назва або розмір не знайдено.</string>
+    <string name="wear_service_error_file_count_mismatch">Помилка: Кількість отриманих файлів не збігається з очікуваною.</string>
+    <string name="wear_service_writing_file">Записую файл: %1$s</string>
+    <string name="wear_service_file_written_successfully">Файл %1$s успішно записано.</string>
+    <string name="wear_service_all_files_transferred">Усі файли передано до інсталятора. Очікую результат…</string>
+    <string name="wear_service_install_error">Помилка встановлення: %1$s</string>
+    <string name="wear_service_uninstall_attempt">Спроба видалення пакету: %1$s</string>
+    <string name="wear_service_uninstall_request_sent">Запит на видалення для %1$s надіслано.</string>
+    <string name="wear_service_error_uninstalling">Помилка запиту на видалення для %1$s: %2$s</string>
+
+    <!-- APK Export -->
+    <string name="wear_service_apk_export_started">Розпочато експорт APK для %1$s…</string>
+    <string name="wear_service_apk_export_error_path">Помилка експорту: Не вдалося отримати шлях до APK для %1$s. Переконайтеся, що програма має дозвіл DUMP.</string>
+    <string name="wear_service_apk_export_error_copy">Помилка експорту: Не вдалося скопіювати APK для %1$s.</string>
+    <string name="wear_service_apk_export_success">APK для %1$s успішно надіслано.</string>
+    <string name="wear_service_apk_export_error_send">Помилка експорту: Не вдалося надіслати APK для %1$s.</string>
+
+    <!-- InstallResultReceiver + -->
+    <string name="install_receiver_confirmation_required">Потрібне підтвердження на годиннику…</string>
+    <string name="install_receiver_operation_uninstall">Видалення</string>
+    <string name="install_receiver_operation_install">Встановлення</string>
+    <string name="install_receiver_status_success">%1$s успішно.</string>
+    <string name="install_receiver_status_failure">%1$s не вдалося.</string>
+    <string name="install_receiver_status_failure_aborted">%1$s перервано.</string>
+    <string name="install_receiver_status_failure_blocked">%1$s заблоковано.</string>
+    <string name="install_receiver_status_failure_conflict">Конфлікт пакетів.</string>
+    <string name="install_receiver_status_failure_incompatible">Додаток несумісний.</string>
+    <string name="install_receiver_status_failure_invalid">Недійсний APK.</string>
+    <string name="install_receiver_status_failure_storage">Недостатньо пам\'яті.</string>
+    <string name="install_receiver_status_unknown_error">Невідома помилка. Код: %1$d</string>
+    <string name="install_receiver_error_sending_result">Не вдалося надіслати результат на телефон</string>
+    <string name="install_receiver_sending_message">Надсилаю повідомлення на телефон: %1$s</string>
+    <string name="install_receiver_error_sending_message">Не вдалося надіслати повідомлення на телефон за шляхом %1$s</string>
+    <string name="install_receiver_tap_to_confirm">Натисніть для підтвердження</string>
+</resources>

@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">WearLoad</string>
+
+    <!-- MainActivity + -->
+    <string name="phone_not_connected">Telefon nicht verbunden</string>
+    <string name="connection_error">Verbindungsfehler: %1$s</string>
+    <string name="permission_granted">Gewährt</string>
+    <string name="permission_not_granted">Nicht gewährt</string>
+    <string name="permission_status">Berechtigung: %1$s</string>
+    <string name="version_info">Version: %1$s (%2$d)</string>
+    <string name="about_app">Über die App</string>
+    <string name="confirm_install">Installation bestätigen</string>
+    <string name="permission_dump_status">DUMP-Berechtigung: %1$s</string>
+
+    <!-- WearFileReceiverService + -->
+    <string name="wear_service_message_received">Nachricht empfangen: %1$s</string>
+    <string name="wear_service_sync_started">Starte vollständige App-Synchronisierung.</string>
+    <string name="wear_service_error_getting_app_list">Fehler beim Abrufen der App-Liste: %1$s</string>
+    <string name="wear_service_registry_sent">Registrierung von %1$d Apps gesendet.</string>
+    <string name="wear_service_error_sending_registry">Fehler beim Senden der Registrierung: %1$s</string>
+    <string name="wear_service_error_apk_not_found">Fehler: APKs nicht in DataItem gefunden.</string>
+    <string name="wear_service_error_package_name_not_found">Fehler: Paketname nicht in DataItem gefunden.</string>
+    <string name="wear_service_files_received">%1$d Dateien für %2$s empfangen. Installation wird gestartet…</string>
+    <string name="wear_service_error_file_not_found">Fehler: Datei apk_%1$d, ihr Name oder ihre Größe nicht gefunden.</string>
+    <string name="wear_service_error_file_count_mismatch">Fehler: Die Anzahl der empfangenen Dateien stimmt nicht mit der erwarteten überein.</string>
+    <string name="wear_service_writing_file">Schreibe Datei: %1$s</string>
+    <string name="wear_service_file_written_successfully">Datei %1$s erfolgreich geschrieben.</string>
+    <string name="wear_service_all_files_transferred">Alle Dateien an den Installer übertragen. Warte auf Ergebnis…</string>
+    <string name="wear_service_install_error">Installationsfehler: %1$s</string>
+    <string name="wear_service_uninstall_attempt">Versuche, Paket zu deinstallieren: %1$s</string>
+    <string name="wear_service_uninstall_request_sent">Deinstallationsanforderung für %1$s gesendet.</string>
+    <string name="wear_service_error_uninstalling">Fehler bei der Anforderung der Deinstallation für %1$s: %2$s</string>
+
+    <!-- APK Export -->
+    <string name="wear_service_apk_export_started">APK-Export für %1$s gestartet…</string>
+    <string name="wear_service_apk_export_error_path">Exportfehler: APK-Pfad für %1$s konnte nicht abgerufen werden. Stellen Sie sicher, dass die App die DUMP-Berechtigung hat.</string>
+    <string name="wear_service_apk_export_error_copy">Exportfehler: APK für %1$s konnte nicht kopiert werden.</string>
+    <string name="wear_service_apk_export_success">APK für %1$s erfolgreich gesendet.</string>
+    <string name="wear_service_apk_export_error_send">Exportfehler: APK für %1$s konnte nicht gesendet werden.</string>
+
+    <!-- InstallResultReceiver + -->
+    <string name="install_receiver_confirmation_required">Bestätigung auf der Uhr erforderlich…</string>
+    <string name="install_receiver_operation_uninstall">Deinstallieren</string>
+    <string name="install_receiver_operation_install">Installieren</string>
+    <string name="install_receiver_status_success">%1$s erfolgreich.</string>
+    <string name="install_receiver_status_failure">%1$s fehlgeschlagen.</string>
+    <string name="install_receiver_status_failure_aborted">%1$s abgebrochen.</string>
+    <string name="install_receiver_status_failure_blocked">%1$s blockiert.</string>
+    <string name="install_receiver_status_failure_conflict">Paketkonflikt.</string>
+    <string name="install_receiver_status_failure_incompatible">App nicht kompatibel.</string>
+    <string name="install_receiver_status_failure_invalid">Ungültige APK.</string>
+    <string name="install_receiver_status_failure_storage">Nicht genügend Speicherplatz.</string>
+    <string name="install_receiver_status_unknown_error">Unbekannter Fehler. Code: %1$d</string>
+    <string name="install_receiver_error_sending_result">Ergebnis konnte nicht an das Telefon gesendet werden</string>
+    <string name="install_receiver_sending_message">Sende Nachricht an das Telefon: %1$s</string>
+    <string name="install_receiver_error_sending_message">Nachricht konnte nicht an das Telefon auf dem Pfad %1$s gesendet werden</string>
+    <string name="install_receiver_tap_to_confirm">Tippen zum Bestätigen</string>
+</resources>

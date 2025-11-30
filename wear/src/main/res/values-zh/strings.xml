@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">WearLoad</string>
+
+    <!-- MainActivity + -->
+    <string name="phone_not_connected">手机未连接</string>
+    <string name="connection_error">连接错误：%1$s</string>
+    <string name="permission_granted">已授予</string>
+    <string name="permission_not_granted">未授予</string>
+    <string name="permission_status">权限：%1$s</string>
+    <string name="version_info">版本：%1$s (%2$d)</string>
+    <string name="about_app">关于应用</string>
+    <string name="confirm_install">确认安装</string>
+    <string name="permission_dump_status">DUMP 权限：%1$s</string>
+
+    <!-- WearFileReceiverService + -->
+    <string name="wear_service_message_received">收到消息：%1$s</string>
+    <string name="wear_service_sync_started">正在开始完全应用同步。</string>
+    <string name="wear_service_error_getting_app_list">获取应用列表时出错：%1$s</string>
+    <string name="wear_service_registry_sent">已发送 %1$d 个应用的注册表。</string>
+    <string name="wear_service_error_sending_registry">发送注册表时出错：%1$s</string>
+    <string name="wear_service_error_apk_not_found">错误：在 DataItem 中找不到 APK。</string>
+    <string name="wear_service_error_package_name_not_found">错误：在 DataItem 中找不到包名。</string>
+    <string name="wear_service_files_received">收到 %1$d 个文件，用于 %2$s。正在开始安装…</string>
+    <string name="wear_service_error_file_not_found">错误：未找到文件 apk_%1$d、其名称或大小。</string>
+    <string name="wear_service_error_file_count_mismatch">错误：收到的文件数与预期不符。</string>
+    <string name="wear_service_writing_file">正在写入文件：%1$s</string>
+    <string name="wear_service_file_written_successfully">文件 %1$s 已成功写入。</string>
+    <string name="wear_service_all_files_transferred">所有文件已传输到安装程序。正在等待结果…</string>
+    <string name="wear_service_install_error">安装错误：%1$s</string>
+    <string name="wear_service_uninstall_attempt">正在尝试卸载包：%1$s</string>
+    <string name="wear_service_uninstall_request_sent">已发送 %1$s 的卸载请求。</string>
+    <string name="wear_service_error_uninstalling">请求卸载 %1$s 时出错：%2$s</string>
+
+    <!-- APK Export -->
+    <string name="wear_service_apk_export_started">已开始为 %1$s 导出 APK…</string>
+    <string name="wear_service_apk_export_error_path">导出错误：无法获取 %1$s 的 APK 路径。请确保应用具有 DUMP 权限。</string>
+    <string name="wear_service_apk_export_error_copy">导出错误：无法复制 %1$s 的 APK。</string>
+    <string name="wear_service_apk_export_success">已成功发送 %1$s 的 APK。</string>
+    <string name="wear_service_apk_export_error_send">导出错误：无法发送 %1$s 的 APK。</string>
+
+    <!-- InstallResultReceiver + -->
+    <string name="install_receiver_confirmation_required">需要在手表上确认…</string>
+    <string name="install_receiver_operation_uninstall">卸载</string>
+    <string name="install_receiver_operation_install">安装</string>
+    <string name="install_receiver_status_success">%1$s 成功。</string>
+    <string name="install_receiver_status_failure">%1$s 失败。</string>
+    <string name="install_receiver_status_failure_aborted">%1$s 已中止。</string>
+    <string name="install_receiver_status_failure_blocked">%1$s 已被阻止。</string>
+    <string name="install_receiver_status_failure_conflict">包冲突。</string>
+    <string name="install_receiver_status_failure_incompatible">应用不兼容。</string>
+    <string name="install_receiver_status_failure_invalid">无效的 APK。</string>
+    <string name="install_receiver_status_failure_storage">存储空间不足。</string>
+    <string name="install_receiver_status_unknown_error">未知错误。代码：%1$d</string>
+    <string name="install_receiver_error_sending_result">无法将结果发送到手机</string>
+    <string name="install_receiver_sending_message">正在向手机发送消息：%1$s</string>
+    <string name="install_receiver_error_sending_message">无法在路径 %1$s 上向手机发送消息</string>
+    <string name="install_receiver_tap_to_confirm">点击确认</string>
+</resources>

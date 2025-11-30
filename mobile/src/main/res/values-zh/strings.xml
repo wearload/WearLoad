@@ -1,0 +1,247 @@
+<resources>
+    <!-- AppListItem + -->
+    <string name="app_list_item_delete_button">删除</string>
+
+    <!-- MainScreen + -->
+    <string name="app_name">WearLoad</string>
+    <string name="wear_installer_title">WearLoad</string>
+    <string name="installed_tab">已安装</string>
+    <string name="files_tab">文件</string>
+    <string name="select_file_button">选择文件</string>
+    <string name="refresh_list_button">刷新列表</string>
+    <string name="app_list_empty">应用列表为空。</string>
+    <string name="label_installed">已安装</string>
+    <string name="label_version">版本</string>
+
+    <!-- SettingsScreen + -->
+    <string name="settings_title">设置</string>
+    <string name="settings_interface_title">界面</string>
+    <string name="settings_decrease_font_size_button">-</string>
+    <string name="settings_increase_font_size_button">+</string>
+    <string name="back_button_content_description">返回</string>
+    <string name="font_size_text">字体大小</string>
+    <string name="settings_logs_on_off_title">在主屏幕上显示日志</string>
+    <string name="useful_links_title">有用链接</string>
+    <string name="fourpda_thread_link_text">↪ 4PDA.</string>
+    <string name="xda_thread_link_text">↪ XDA.</string>
+    <string name="settings_licenses_title">许可协议</string>
+    <string name="settings_licenses_content">本软件按“原样”提供，不作任何保证。作者对因使用或无法使用本软件而造成的任何损害不承担任何责任。</string>
+    <string name="settings_buy_coffee_title">请我喝杯咖啡</string>
+    <string name="settings_paypal_button">PayPal</string>
+    <string name="settings_version_info">版本 %1$s (%2$d)</string>
+    <string name="friends_link_text">Keddnyo GitHub</string>
+
+    <!-- FileProcessor + -->
+    <string name="file_processor_cant_get_package_name">无法从 APK 获取包名。</string>
+    <string name="file_processor_cant_check_file">无法检查文件，发送已中止。</string>
+    <string name="file_processor_error_processing_file">处理文件时出错：%1$s</string>
+    <string name="file_processor_unpacking_archive">正在解压存档…</string>
+    <string name="file_processor_found_apks">找到 %1$d 个 APK。请选择要安装的文件。</string>
+    <string name="file_processor_no_apks_in_archive">存档中未找到 APK。</string>
+    <string name="file_processor_error_unpacking">解压错误：%1$s</string>
+    <string name="file_processor_error_parsing_apk">APK 解析错误：%1$s</string>
+    <string name="file_processor_error_getting_file_path">获取文件路径时出错：%1$s</string>
+
+    <!-- MainActivity + -->
+    <string name="main_activity_requesting_manage_external_storage">正在请求 MANAGE_EXTERNAL_STORAGE 权限。</string>
+    <string name="main_activity_no_apk_selected_in_archive">存档中未选择任何 APK。</string>
+    <string name="main_activity_cant_get_package_name">无法从 APK 获取包名。</string>
+    <string name="main_activity_cant_check_files_from_archive">无法检查存档中的文件。</string>
+    <string name="main_activity_error_cant_get_package_name_for_sending">错误：无法获取要发送的包名。</string>
+    <string name="main_activity_error_cant_get_path_to_file_for_sending">错误：无法获取要发送的文件路径。</string>
+
+    <!-- WearableConnector + -->
+    <string name="wear_connector_registry_received">收到 %1$d 个应用的注册表。</string>
+    <string name="wear_connector_error_saving_icon">保存 %1$s 的图标时出错：%2$s</string>
+    <string name="wear_connector_error_processing_card">处理 %1$s 的卡片时出错：%2$s</string>
+    <string name="wear_connector_unknown_message">收到未知消息：%1$s</string>
+    <string name="wear_connector_no_connected_devices">没有连接的设备。</string>
+    <string name="wear_connector_error_sync_request">同步请求错误：%1$s</string>
+    <string name="wear_connector_request_delete">正在请求删除 %1$s…</string>
+    <string name="wear_connector_error_deleting">删除错误：%1$s</string>
+    <string name="wear_connector_file_not_found">文件未找到。</string>
+    <string name="wear_connector_preparing_to_send_file">正在准备为包 %2$s 发送文件 %1$s…</string>
+    <string name="wear_connector_error_no_connected_devices">错误：没有连接的设备</string>
+    <string name="wear_connector_adding_file">正在添加文件：%1$s，大小：%2$d</string>
+    <string name="wear_connector_sending_data_item_single_file">正在发送包含 1 个文件的 DataItem…</string>
+    <string name="wear_connector_file_sent_successfully">文件发送成功。</string>
+    <string name="wear_connector_error_sending">发送错误：%1$s</string>
+    <string name="wear_connector_no_files_selected">未选择任何文件。</string>
+    <string name="wear_connector_preparing_to_send_multiple_files">正在准备为包 %2$s 发送 %1$d 个文件…</string>
+    <string name="wear_connector_error_getting_file_size">错误：无法获取 %1$s 的文件大小</string>
+    <string name="wear_connector_sending_data_item_multiple_files">正在发送包含 %1$d 个文件的 DataItem…</string>
+
+    <string name="developer_profile_link_4pda_text">开发者资料 4PDA</string>
+    <string name="developer_profile_link_xda_text">开发者资料 XDA</string>
+    <string name="instructions_title">说明</string>
+    <string name="instruction_step_1">1. 在手表上安装 WearLoad (Watch) 应用。</string>
+    <string name="instruction_step_2">2. 首次在手表上启动时，按“权限”，如果您的型号允许，您将看到一个对话框，否则请使用 ADB 方法。</string>
+    <string name="instruction_step_2_1">2.1. ADB 命令：</string>
+    <string name="instruction_step_2_1_command">appops set com.serhio.wearload REQUEST_INSTALL_PACKAGES allow</string>
+    <string name="instruction_step_3">3. 在手机上，选择一个文件（.apk / .apks / .zip）。</string>
+    <string name="instruction_step_4">4. 在手表上确认安装 - 您就完成了。</string>
+    <string name="open_in_4pda_client">在 4PDA 客户端中打开</string>
+    <string name="open_in_browser">在浏览器中打开</string>
+    <string name="about_title">关于</string>
+    <string name="about_content">在 Wear OS 上安装应用从未如此简单 =)</string>
+
+    <!-- LogView + -->
+    <string name="wear_installer_logs">WearLoad 日志</string>
+    <string name="copy_button_content_description">复制</string>
+    <string name="clear_button_content_description">清除</string>
+    <string name="log_is_empty">日志为空</string>
+
+    <!-- FileManagerScreen + -->
+    <string name="file_manager_empty_list">列表为空，可能需要扫描。</string>
+    <string name="file_manager_select_file">选择</string>
+    <string name="file_manager_delete_file">删除</string>
+    <string name="file_manager_delete_confirmation_title">确认</string>
+    <string name="file_manager_delete_confirmation_message">您确定要删除此文件吗？</string>
+    <string name="file_manager_button_yes">是</string>
+    <string name="file_manager_button_no">否</string>
+    <string name="file_manager_button_ok">确定</string>
+    <string name="file_manager_open_folder_with">用…打开文件夹</string>
+    <string name="file_manager_no_app_to_open_folder">未找到用于打开文件夹的应用</string>
+    <string name="file_manager_select_file_description">选择文件</string>
+    <string name="file_manager_delete_file_description">删除文件</string>
+    <string name="file_manager_share_file_description">分享文件</string>
+    <string name="file_manager_share_file_with">分享文件方式...</string>
+    <string name="file_manager_error_sharing_file">分享文件时出错</string>
+    <string name="watch_status_not_installed">未安装</string>
+    <string name="watch_status_installed">已安装</string>
+    <string name="watch_status_update_available">有可用更新</string>
+    <string name="settings_display_file_size_title">显示文件大小</string>
+    <string name="settings_image_preview_size_title">图片预览大小</string>
+    <string name="settings_decrease_image_preview_size_button">-</string>
+    <string name="settings_increase_image_preview_size_button">+</string>
+
+        <!-- FileManagerViewModel -->
+    <string name="file_manager_vm_cache_cleared">从缓存中清除了 %1$d 个临时文件。</string>
+    <string name="file_manager_vm_error_clearing_cache">清除缓存时出错：%1$s</string>
+    <string name="file_manager_vm_loading_cached_files">正在加载缓存文件以进行比较…</string>
+    <string name="file_manager_vm_loaded_cached_files">已加载 %1$d 个缓存文件以进行比较。</string>
+    <string name="file_manager_vm_scanning_filesystem">正在开始文件系统扫描…</string>
+    <string name="file_manager_vm_found_potential_files">找到 %1$d 个潜在文件。正在进行分析…</string>
+    <string name="file_manager_vm_added_new_apps">已添加 %1$d 个新应用。</string>
+    <string name="file_manager_vm_updated_apps">已更新 %1$d 个应用。</string>
+    <string name="file_manager_vm_deleted_apps">已删除 %1$d 个应用。</string>
+    <string name="file_manager_vm_app_list_actual">应用列表是最新的。</string>
+    <string name="file_manager_vm_analysis_finished">分析完成。找到 %1$d 个应用。</string>
+    <string name="file_manager_vm_file_deleted">文件已删除：%1$s</string>
+    <string name="file_manager_vm_file_not_deleted_from_disk">无法从磁盘删除文件（可能已被删除）。记录已从数据库中删除：%1$s</string>
+    <string name="file_manager_vm_error_deleting_file">删除文件时出错：%1$s</string>
+    <string name="file_manager_vm_analysis_progress">分析</string>
+    <string name="file_manager_vm_analysis_summary">分析完成。已添加: %1$d, 已更新: %2$d, 错误: %3$d</string>
+    <string name="file_manager_vm_analysis_finished_prefix">分析完成。 </string>
+    <string name="file_manager_vm_analysis_added">已添加: %1$d</string>
+    <string name="file_manager_vm_analysis_updated">已更新: %1$d</string>
+    <string name="file_manager_vm_analysis_errors">错误: %1$d</string>
+    <string name="file_manager_vm_analysis_skipped">已跳过: %1$d</string>
+
+    <string name="file_manager_vm_error_invalid_zip">错误：无效的 ZIP 存档格式：%1$s</string>
+    <string name="file_manager_vm_error_reading_zip">错误：无法读取存档 %1$s。它可能已损坏或未完全下载。</string>
+
+    <!-- InstallConfirmationDialog + -->
+    <string name="install_confirmation_warning">警告</string>
+    <string name="install_confirmation_title">安装确认</string>
+    <string name="install_confirmation_file">文件：%1$s\n</string>
+    <string name="install_confirmation_format">格式：%1$s\n</string>
+    <string name="install_confirmation_target_sdk">目标 SDK（快速）：%1$s\n</string>
+    <string name="install_confirmation_min_sdk">最低 SDK（清单）：%1$s\n</string>
+    <string name="install_confirmation_target_sdk_from_manifest">目标 SDK（清单）：%1$s\n</string>
+    <string name="install_confirmation_fallback_parser">\n（使用备用解析器）\n</string>
+    <string name="install_confirmation_wsl_warning">\n\n这是一种旧格式的表盘（WSL）。在较新版本的 Wear OS 上，其安装很可能会失败。仍然继续吗？</string>
+    <string name="install_confirmation_continue_button">继续</string>
+    <string name="install_confirmation_install_button">安装</string>
+    <string name="install_confirmation_cancel_button">取消</string>
+
+    <!-- ApkSelectionDialog + -->
+    <string name="apk_selection_title">选择要安装的 APK</string>
+    <string name="apk_selection_cancel_button">取消</string>
+        <string name="apk_selection_install_button">安装</string>
+    
+        <string name="settings_watch_client_title">手表客户端</string>
+    <string name="settings_companion_checking">正在检查配套应用...</string>
+    <string name="settings_companion_found">已找到配套应用。您可以尝试使用 WearLoad 提供的标准方法更新 APK。</string>
+    <string name="settings_companion_update_button">更新 WearLoad</string>
+    <string name="settings_companion_not_found">在已安装的应用列表中找不到配套应用。</string>
+        <string name="adb_install_description">使用 ADB 安装、更新或授予权限。这是一种替代的、更高级的方法，但正处于测试阶段！</string>
+        <string name="adb_alternative_button">替代方案 (ADB)</string>
+        <string name="save_apk_description">将配套 APK 文件保存到手机内存中，以便以任何其他方式安装。</string>
+        <string name="youtube_link_text">↪ YouTube</string>
+            <string name="expand_button_content_description">展开</string>
+        
+            <!-- AdbScreen -->
+            <string name="adb_settings_title">通过 ADB 设置</string>
+            <string name="exit_button_description">退出</string>
+            <string name="adb_connection_title">通过 ADB 连接</string>
+            <string name="adb_connection_description">此功能允许您使用无线调试通过 Wi-Fi 将应用程序 (.apk) 直接安装到您的手表上。</string>
+            <string name="new_connection_instruction">如果这是您第一次连接到此设备，请选择“新连接”。您需要在手表的开发者菜单中启用“无线调试”并按照说明进行操作。</string>
+            <string name="new_connection_button">新连接（配对）</string>
+            <string name="direct_connection_instruction">如果您之前已配对或想手动连接，请选择“直接连接”。请确保手表上的“无线调试”已启用。</string>
+            <string name="direct_connection_button">直接连接</string>
+            <string name="pairing_step_1_title">第 1 步：配对</string>
+            <string name="pairing_step_1_instruction">输入您在手表屏幕上看到的 IP 地址和端口。您可以按“扫描”自动查找它们。</string>
+            <string name="ip_address_label">IP 地址</string>
+            <string name="port_label">端口</string>
+            <string name="scan_for_pairing_button">扫描配对</string>
+            <string name="enter_pairing_code_instruction">扫描或手动输入后，从手表屏幕输入 6 位数的配对码。</string>
+            <string name="pairing_code_label">配对码</string>
+            <string name="perform_pairing_button">执行配对</string>
+            <string name="connection_step_2_title">第 2 步：连接</string>
+            <string name="connection_step_2_instruction_1">现在您需要连接。如果您刚刚配对，IP 地址可能相同，但端口已更改。</string>
+            <string name="connection_step_2_instruction_2">在手表的“无线调试”菜单的开关下方，您将看到用于连接的 IP 地址和端口。在下方输入它们。</string>
+            <string name="connect_button">连接</string>
+            <string name="install_step_3_title">第 3 步：安装和设置</string>
+            <string name="install_step_3_instruction_1">我们现在将自动在您的手表上安装客户端并授予其必要的权限。只需按下面的按钮即可。</string>
+            <string name="installation_progress_text">正在安装：</string>
+            <string name="install_step_3_instruction_2">按下面的按钮开始。</string>
+            <string name="install_and_setup_button">安装和设置</string>
+            <string name="setup_finished_title">设置完成！</string>
+            <string name="setup_finished_description">您现在可以使用手表上的客户端来安装应用程序。</string>
+                <string name="finish_button">完成</string>
+            
+                <!-- AdbViewModel -->
+                <string name="pairing_success_message">配对成功！现在输入连接端口。</string>
+                <string name="pairing_error_message">配对错误。请检查数据、代码并重试。可能已超时。</string>
+                <string name="ip_port_not_specified_error">未指定 IP 地址或端口。</string>
+                <string name="connecting_to_device_message">正在连接到 %1$s:%2$d...</string>
+                <string name="connection_stable_message">连接稳定。继续安装。</string>
+                <string name="connection_error_timeout_message">连接错误。请检查 IP、端口和设备可用性。可能已超时。</string>
+                <string name="connection_error_pairing_required">连接错误：需要配对。请返回上一步并选择“新连接（配对）”。</string>
+                <string name="connection_error_generic">连接错误：%1$s。请检查 IP、端口和设备可用性。</string>
+                <string name="installation_start_message">开始安装...</string>
+                <string name="installation_retry_message">正在重试安装 (%1$d/%2$d)...</string>
+                <string name="reconnect_failed_message">重新连接安装失败。</string>
+                <string name="reconnecting_for_install_message">正在重新连接以进行安装...</string>
+                <string name="reconnect_success_continue_install_message">重新连接成功。继续安装...</string>
+                <string name="installation_error_retry_message">安装错误。2 秒后重试...</string>
+                <string name="installation_error_generic">安装错误：%1$s。</string>
+                <string name="installation_complete_granting_permissions_message">安装完成。正在授予权限...</string>
+                <string name="grant_permission_error_message">权限授予错误：%1$s。</string>
+                <string name="permission_granted_checking_message">已授予安装权限。正在检查...</string>
+                <string name="permission_check_timeout_message">检查安装权限超时。设备可能没有响应。</string>
+                <string name="all_permissions_granted_setup_complete_message">所有权限已授予并检查。设置完成！</string>
+                <string name="permission_not_confirmed_message">授予后未确认安装权限。</string>
+                    <string name="critical_error_message">严重错误：%1$s</string>
+                    <string name="unknown_error_message">未知错误。</string>
+                        <string name="timeout_operation_message">操作超时。</string>
+                    
+                        <!-- Generic labels -->
+                        <string name="label_size_with_colon">大小：</string>
+                        <string name="label_downloaded">已下载</string>
+
+                        <!-- SettingsScreen new display options -->
+                        <string name="settings_display_version_title">显示版本</string>
+                        <string name="settings_display_package_name_title">显示包名</string>
+                        <string name="settings_display_date_time_title">显示日期和时间</string>
+                        <string name="settings_display_label_title">显示标签（标题）</string>
+
+                        <!-- DataLayerListenerService -->
+                        <string name="error_prefix">错误： </string>
+                        <string name="success_prefix">成功： </string>
+                        <string name="mediastore_create_error">无法创建新的 MediaStore 条目。</string>
+                        <string name="output_stream_error">无法获取输出流。</string>
+                        <string name="error_details_prefix"> (详情： </string>
+                        <string name="error_details_suffix">)</string>
+                    </resources>

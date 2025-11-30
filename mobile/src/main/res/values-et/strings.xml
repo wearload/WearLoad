@@ -1,0 +1,254 @@
+<resources>
+    <!-- AppListItem + -->
+    <string name="app_list_item_delete_button">Kustuta</string>
+    <string name="app_list_item_download_button">Laadi alla</string>
+
+    <!-- MainScreen + -->
+    <string name="app_name">WearLoad</string>
+    <string name="wear_installer_title">WearLoad</string>
+    <string name="installed_tab">Paigaldatud</string>
+    <string name="files_tab">Failid</string>
+    <string name="select_file_button">Vali fail</string>
+    <string name="refresh_list_button">Värskenda loendit</string>
+    <string name="app_list_empty">Rakenduste loend on tühi.</string>
+    <string name="label_installed">Paigaldatud</string>
+    <string name="label_version">versioon</string>
+
+    <!-- SettingsScreen + -->
+    <string name="settings_title">Seaded</string>
+    <string name="settings_interface_title">Liides</string>
+    <string name="settings_decrease_font_size_button">-</string>
+    <string name="settings_increase_font_size_button">+</string>
+    <string name="back_button_content_description">Tagasi</string>
+    <string name="font_size_text">Fondi suurus</string>
+    <string name="settings_logs_on_off_title">Kuva logid peaekraanil</string>
+    <string name="useful_links_title">Kasulikud lingid</string>
+    <string name="fourpda_thread_link_text">↪ 4PDA.</string>
+    <string name="xda_thread_link_text">↪ XDA.</string>
+    <string name="settings_licenses_title">Litsentsilepingud</string>
+    <string name="settings_licenses_content">Tarkvara pakutakse “nagu on” ilma garantiideta. Autor ei vastuta tarkvara kasutamisest või mittekasutamisest tulenevate kahjude eest.</string>
+    <string name="settings_buy_coffee_title">Osta mulle kohvi</string>
+    <string name="settings_paypal_button">PayPal</string>
+    <string name="settings_version_info">Versioon %1$s (%2$d)</string>
+    <string name="friends_link_text">Keddnyo GitHub</string>
+
+    <!-- FileProcessor + -->
+    <string name="file_processor_cant_get_package_name">Paketi nime hankimine APK-st ebaõnnestus.</string>
+    <string name="file_processor_cant_check_file">Faili kontrollimine ebaõnnestus, saatmine katkestati.</string>
+    <string name="file_processor_error_processing_file">Faili töötlemise viga: %1$s</string>
+    <string name="file_processor_unpacking_archive">Arhiivi lahtipakkimine…</string>
+    <string name="file_processor_found_apks">Leitud %1$d APK-d. Valige installitavad failid.</string>
+    <string name="file_processor_no_apks_in_archive">Arhiivist ei leitud APK-sid.</string>
+    <string name="file_processor_error_unpacking">Lahtipakkimise viga: %1$s</string>
+    <string name="file_processor_error_parsing_apk">APK parsimise viga: %1$s</string>
+    <string name="file_processor_error_getting_file_path">Faili tee hankimise viga: %1$s</string>
+
+    <!-- MainActivity + -->
+    <string name="main_activity_requesting_manage_external_storage">Taotlen MANAGE_EXTERNAL_STORAGE luba.</string>
+    <string name="main_activity_no_apk_selected_in_archive">Arhiivist pole APK-d valitud.</string>
+    <string name="main_activity_cant_get_package_name">Paketi nime hankimine APK-st ebaõnnestus.</string>
+    <string name="main_activity_cant_check_files_from_archive">Arhiivist failide kontrollimine ebaõnnestus.</string>
+    <string name="main_activity_error_cant_get_package_name_for_sending">Viga: Paketi nime hankimine saatmiseks ebaõnnestus.</string>
+    <string name="main_activity_error_cant_get_path_to_file_for_sending">Viga: Faili tee hankimine saatmiseks ebaõnnestus.</string>
+
+    <!-- WearableConnector + -->
+    <string name="wear_connector_registry_received">Vastu võetud %1$d rakenduse register.</string>
+    <string name="wear_connector_error_saving_icon">Ikooni salvestamise viga %1$s jaoks: %2$s</string>
+    <string name="wear_connector_error_processing_card">Kaardi töötlemise viga %1$s jaoks: %2$s</string>
+    <string name="wear_connector_unknown_message">Vastu võetud tundmatu sõnum: %1$s</string>
+    <string name="wear_connector_no_connected_devices">Ühendatud seadmeid pole.</string>
+    <string name="wear_connector_error_sync_request">Sünkroonimistaotluse viga: %1$s</string>
+    <string name="wear_connector_request_delete">Kustutamise taotlemine %1$s jaoks…</string>
+    <string name="wear_connector_error_deleting">Kustutamise viga: %1$s</string>
+    <string name="wear_connector_requesting_apk">APK taotlemine %1$s jaoks…</string>
+    <string name="wear_connector_apk_request_sent">APK taotlus %1$s jaoks saadetud.</string>
+    <string name="wear_connector_error_requesting_apk">APK taotlemise viga: %1$s</string>
+    <string name="wear_connector_file_not_found">Faili ei leitud.</string>
+    <string name="wear_connector_preparing_to_send_file">Faili %1$s paketi %2$s jaoks saatmise ettevalmistamine…</string>
+    <string name="wear_connector_error_no_connected_devices">Viga: Ühendatud seadmeid pole</string>
+    <string name="wear_connector_adding_file">Faili lisamine: %1$s, suurus: %2$d</string>
+    <string name="wear_connector_sending_data_item_single_file">DataItemi saatmine 1 failiga…</string>
+    <string name="wear_connector_file_sent_successfully">Fail edukalt saadetud.</string>
+    <string name="wear_connector_error_sending">Saatmisviga: %1$s</string>
+    <string name="wear_connector_no_files_selected">Faile pole valitud.</string>
+    <string name="wear_connector_preparing_to_send_multiple_files">Valmistun saatma %1$d faili paketi %2$s jaoks…</string>
+    <string name="wear_connector_error_getting_file_size">Viga: Faili suuruse hankimine %1$s jaoks ebaõnnestus</string>
+    <string name="wear_connector_sending_data_item_multiple_files">DataItemi saatmine %1$d failiga…</string>
+
+    <string name="developer_profile_link_4pda_text">Arendaja profiil 4PDA</string>
+    <string name="developer_profile_link_xda_text">Arendaja profiil XDA</string>
+    <string name="instructions_title">Juhised</string>
+    <string name="instruction_step_1">1. Installige WearLoad (Watch) rakendus oma kellale.</string>
+    <string name="instruction_step_2">2. Esimesel käivitamisel kellal vajutage Lube ja kui teie mudel seda võimaldab, näete dialoogiboksi, kui mitte, siis kasutage ADB meetodit.</string>
+    <string name="instruction_step_2_1">2.1. ADB käsk:</string>
+    <string name="instruction_step_2_1_command">appops set com.serhio.wearload REQUEST_INSTALL_PACKAGES allow</string>
+    <string name="instruction_step_3">3. Valige oma telefonis fail (.apk / .apks / .zip).</string>
+    <string name="instruction_step_4">4. Kinnitage installimine kellal - olete valmis.</string>
+    <string name="open_in_4pda_client">Ava 4PDA kliendis</string>
+    <string name="open_in_browser">Ava brauseris</string>
+    <string name="about_title">Teave</string>
+    <string name="about_content">Rakenduste installimine Wear OS-i pole kunagi olnud nii lihtne =)</string>
+
+    <!-- LogView + -->
+    <string name="wear_installer_logs">WearLoad</string>
+    <string name="copy_button_content_description">Kopeeri</string>
+    <string name="clear_button_content_description">Puhasta</string>
+    <string name="log_is_empty">Logi on tühi</string>
+
+    <!-- FileManagerScreen + -->
+    <string name="file_manager_empty_list">Loend on tühi, võib osutuda vajalikuks skaneerimine.</string>
+    <string name="file_manager_select_file">Vali</string>
+    <string name="file_manager_delete_file">Kustuta</string>
+    <string name="file_manager_delete_confirmation_title">Kinnitus</string>
+    <string name="file_manager_delete_confirmation_message">Kas olete kindel, et soovite selle faili kustutada?</string>
+    <string name="file_manager_button_yes">Jah</string>
+    <string name="file_manager_button_no">Ei</string>
+    <string name="file_manager_button_ok">OK</string>
+    <string name="file_manager_open_folder_with">Ava kaust koos…</string>
+    <string name="file_manager_no_app_to_open_folder">Kausta avamiseks rakendust ei leitud</string>
+    <string name="file_manager_select_file_description">Vali fail</string>
+    <string name="file_manager_delete_file_description">Kustuta fail</string>
+    <string name="file_manager_share_file_description">Jaga faili</string>
+    <string name="file_manager_share_file_with">Jaga faili kasutades…</string>
+    <string name="file_manager_error_sharing_file">Viga faili jagamisel</string>
+    <string name="watch_status_not_installed">Installimata</string>
+    <string name="watch_status_installed">Paigaldatud</string>
+    <string name="watch_status_update_available">Uuendus saadaval</string>
+    <string name="settings_display_file_size_title">Kuva faili suurus</string>
+
+        <!-- FileManagerViewModel -->
+    <string name="file_manager_vm_cache_cleared">Kustutatud %1$d ajutist faili vahemälust.</string>
+    <string name="file_manager_vm_error_clearing_cache">Viga vahemälu tühjendamisel: %1$s</string>
+    <string name="file_manager_vm_loading_cached_files">Vahemällu salvestatud failide laadimine võrdlemiseks…</string>
+    <string name="file_manager_vm_loaded_cached_files">Laaditud %1$d vahemällu salvestatud faili võrdlemiseks.</string>
+    <string name="file_manager_vm_scanning_filesystem">Failisüsteemi skaneerimise alustamine…</string>
+    <string name="file_manager_vm_found_potential_files">Leitud %1$d potentsiaalset faili. Analüüs käib…</string>
+    <string name="file_manager_vm_added_new_apps">Lisatud %1$d uut rakendust.</string>
+    <string name="file_manager_vm_updated_apps">Uuendatud %1$d rakendust.</string>
+    <string name="file_manager_vm_deleted_apps">Kustutatud %1$d rakendust.</string>
+    <string name="file_manager_vm_app_list_actual">Rakenduste loend on ajakohane.</string>
+    <string name="file_manager_vm_analysis_finished">Analüüs lõpetatud. Leitud %1$d rakendust.</string>
+    <string name="file_manager_vm_file_deleted">Fail kustutatud: %1$s</string>
+    <string name="file_manager_vm_file_not_deleted_from_disk">Faili kustutamine kettalt ebaõnnestus (võib-olla juba kustutatud). Kirje kustutatud andmebaasist: %1$s</string>
+    <string name="file_manager_vm_error_deleting_file">Faili kustutamise viga: %1$s</string>
+    <string name="file_manager_vm_analysis_progress">Analüüs</string>
+    <string name="file_manager_vm_analysis_summary">Analüüs lõpetatud. Lisatud: %1$d, Uuendatud: %2$d, Vigu: %3$d</string>
+    <string name="file_manager_vm_analysis_finished_prefix">Analüüs lõpetatud. </string>
+    <string name="file_manager_vm_analysis_added">Lisatud: %1$d</string>
+    <string name="file_manager_vm_analysis_updated">Uuendatud: %1$d</string>
+    <string name="file_manager_vm_analysis_errors">Vigu: %1$d</string>
+    <string name="file_manager_vm_analysis_skipped">Vahele jäetud: %1$d</string>
+
+    <string name="file_manager_vm_error_invalid_zip">Viga: vale ZIP-arhiivi vorming: %1$s</string>
+    <string name="file_manager_vm_error_reading_zip">Viga: arhiivi %1$s lugemine ebaõnnestus. See võib olla rikutud või mittetäielikult alla laaditud.</string>
+
+    <!-- InstallConfirmationDialog + -->
+    <string name="install_confirmation_warning">Hoiatus</string>
+    <string name="install_confirmation_title">Installimise kinnitus</string>
+    <string name="install_confirmation_file">Fail: %1$s\n</string>
+    <string name="install_confirmation_format">Formaat: %1$s\n</string>
+    <string name="install_confirmation_target_sdk">Siht-SDK (kiire): %1$s\n</string>
+    <string name="install_confirmation_min_sdk">Min SDK (manifest): %1$s\n</string>
+    <string name="install_confirmation_target_sdk_from_manifest">Siht-SDK (manifest): %1$s\n</string>
+    <string name="install_confirmation_fallback_parser">\n(Kasutati alternatiivset parserit)\n</string>
+    <string name="install_confirmation_wsl_warning">\n\nSee on vana formaadi kella sihverplaat (WSL). Selle installimine tõenäoliselt ebaõnnestub Wear OS-i uuematel versioonidel. Jätkata ikkagi?</string>
+    <string name="install_confirmation_continue_button">Jätka</string>
+    <string name="install_confirmation_install_button">Installi</string>
+    <string name="install_confirmation_cancel_button">Tühista</string>
+
+    <!-- ApkSelectionDialog + -->
+    <string name="apk_selection_title">Vali installitav APK</string>
+    <string name="apk_selection_cancel_button">Tühista</string>
+    <string name="apk_selection_install_button">Installi</string>
+    <string name="save_apk_button">Salvesta APK</string>
+
+    <!-- DataLayerListenerService -->
+    <string name="apk_receive_error_missing_data">APK vastuvõtmise viga: puuduv fail või paketi nimi.</string>
+    <string name="apk_receive_success">Fail %1$s.zip salvestatud kausta Downloads/WearLoad</string>
+    <string name="apk_receive_error_saving">APK salvestamise viga: %1$s</string>
+
+    <string name="settings_watch_client_title">Kella klient</string>
+    <string name="settings_companion_checking">Otsin kaasrakendust...</string>
+    <string name="settings_companion_found">Kaasrakendus leitud. Võite proovida APK-d värskendada WearLoadi pakutava standardmeetodiga.</string>
+    <string name="settings_companion_update_button">Värskenda WearLoad</string>
+    <string name="settings_companion_not_found">Kaasrakendust ei leitud installitud rakenduste loendist.</string>
+    <string name="adb_install_description">Kasutage ADB-d installimiseks, värskendamiseks või lubade andmiseks. See on alternatiivne, arenenum meetod, kuid see on testimisjärgus!</string>
+    <string name="adb_alternative_button">Alternatiivne (ADB)</string>
+    <string name="save_apk_description">Salvestage kaasrakenduse APK-fail telefoni mällu, et seda muul viisil installida.</string>
+    <string name="youtube_link_text">↪ YouTube</string>
+    <string name="expand_button_content_description">Laienda</string>
+
+    <!-- AdbScreen -->
+    <string name="adb_settings_title">Seadistamine ADB kaudu</string>
+    <string name="exit_button_description">Välju</string>
+    <string name="adb_connection_title">Ühendus ADB kaudu</string>
+    <string name="adb_connection_description">See funktsioon võimaldab teil installida rakendusi (.apk) otse oma kellale Wi-Fi kaudu, kasutades juhtmevaba silumist.</string>
+    <string name="new_connection_instruction">Kui ühendate selle seadmega esimest korda, valige \'Uus ühendus\'. Peate oma kella arendajamenüüs lubama \'Juhtmevaba silumine\' ja järgima juhiseid.</string>
+    <string name="new_connection_button">Uus ühendus (sidumine)</string>
+    <string name="direct_connection_instruction">Kui olete varem sidunud või soovite ühenduda käsitsi, valige \'Otseühendus\'. Veenduge, et teie kellal on \'Juhtmevaba silumine\' lubatud.</string>
+    <string name="direct_connection_button">Otseühendus</string>
+    <string name="pairing_step_1_title">1. samm: Sidumine</string>
+    <string name="pairing_step_1_instruction">Sisestage IP-aadress ja port, mida näete kella ekraanil. Saate vajutada \'Skanni\', et need automaatselt leida.</string>
+    <string name="ip_address_label">IP-aadress</string>
+    <string name="port_label">Port</string>
+    <string name="scan_for_pairing_button">Skanni sidumiseks</string>
+    <string name="enter_pairing_code_instruction">Pärast skaneerimist või käsitsi sisestamist sisestage kella ekraanilt 6-kohaline sidumiskood.</string>
+    <string name="pairing_code_label">Sidumiskood</string>
+    <string name="perform_pairing_button">Teosta sidumine</string>
+    <string name="connection_step_2_title">2. samm: Ühendus</string>
+    <string name="connection_step_2_instruction_1">Nüüd peate ühenduma. Kui olete just sidunud, on IP-aadress tõenäoliselt sama, kuid port on muutunud.</string>
+    <string name="connection_step_2_instruction_2">Kellal, menüüs \'Juhtmevaba silumine\' lüliti all, näete ühenduse IP-aadressi ja porti. Sisestage need allapoole.</string>
+    <string name="connect_button">Ühenda</string>
+    <string name="install_step_3_title">3. samm: Installimine ja seadistamine</string>
+    <string name="install_step_3_instruction_1">Nüüd installime kliendi automaatselt teie kellale ja anname sellele vajalikud load. Lihtsalt vajutage allolevat nuppu.</string>
+    <string name="installation_progress_text">Installimine käib: </string>
+    <string name="install_step_3_instruction_2">Alustamiseks vajutage allolevat nuppu.</string>
+    <string name="install_and_setup_button">Installi ja seadista</string>
+    <string name="setup_finished_title">Seadistamine lõpetatud!</string>
+    <string name="setup_finished_description">Nüüd saate kasutada klienti oma kellal rakenduste installimiseks.</string>
+    <string name="finish_button">Lõpeta</string>
+
+    <!-- AdbViewModel -->
+    <string name="pairing_success_message">Sidumine edukas! Nüüd sisestage ühenduse port.</string>
+    <string name="pairing_error_message">Sidumise viga. Kontrollige andmeid, koodi ja proovige uuesti. Võimalik, et aegumine on toimunud.</string>
+    <string name="ip_port_not_specified_error">IP-aadress või port pole määratud.</string>
+    <string name="connecting_to_device_message">Ühendamine seadmega %1$s:%2$d...</string>
+    <string name="connection_stable_message">Ühendus stabiilne. Jätkan installimisega.</string>
+    <string name="connection_error_timeout_message">Ühenduse viga. Kontrollige IP-d, porti ja seadme saadavust.Võimalik, et aegumine on toimunud.</string>
+    <string name="connection_error_pairing_required">Ühenduse viga: sidumine vajalik. Palun minge tagasi eelmisele sammule ja valige \'Uus ühendus (sidumine)\'.</string>
+    <string name="connection_error_generic">Ühenduse viga: %1$s. Kontrollige IP-d, porti ja seadme saadavust.</string>
+    <string name="installation_start_message">Installimise alustamine...</string>
+    <string name="installation_retry_message">Installimise kordamine (%1$d/%2$d)...</string>
+    <string name="reconnect_failed_message">Installimiseks uuesti ühendamine ebaõnnestus.</string>
+    <string name="reconnecting_for_install_message">Installimiseks uuesti ühendamine...</string>
+    <string name="reconnect_success_continue_install_message">Uuesti ühendamine edukas. Jätkan installimisega...</string>
+    <string name="installation_error_retry_message">Installimise viga. Proovin uuesti 2 sekundi pärast...</string>
+    <string name="installation_error_generic">Installimise viga: %1$s.</string>
+    <string name="installation_complete_granting_permissions_message">Installimine lõpetatud. Lubade andmine...</string>
+    <string name="grant_permission_error_message">Lubade andmise viga: %1$s.</string>
+    <string name="permission_granted_checking_message">Installimisluba antud. Kontrollin...</string>
+    <string name="permission_check_timeout_message">Installimisluba kontrollimise aegumine. Seade ei pruugi vastata.</string>
+    <string name="all_permissions_granted_setup_complete_message">Kõik load antud ja kontrollitud. Seadistamine lõpetatud!</string>
+    <string name="permission_not_confirmed_message">Installimisluba ei kinnitatud pärast andmist.</string>
+    <string name="critical_error_message">Kriitiline viga: %1$s</string>
+    <string name="unknown_error_message">Tundmatu viga.</string>
+    <string name="timeout_operation_message">Aegumise operatsioon.</string>
+
+    <!-- Generic labels -->
+    <string name="label_size_with_colon">Suurus: </string>
+    <string name="label_downloaded">Allalaaditud</string>
+
+    <!-- SettingsScreen new display options -->
+    <string name="settings_display_version_title">Kuva versioon</string>
+    <string name="settings_display_package_name_title">Kuva paketi nimi</string>
+    <string name="settings_display_date_time_title">Kuva kuupäev ja kellaaeg</string>
+    <string name="settings_display_label_title">Kuva silt (pealkiri)</string>
+
+    <!-- DataLayerListenerService -->
+    <string name="error_prefix">Viga: </string>
+    <string name="success_prefix">Edu: </string>
+    <string name="mediastore_create_error">Uue MediaStore kirje loomine ebaõnnestus.</string>
+    <string name="output_stream_error">Väljundvoo hankimine ebaõnnestus.</string>
+    <string name="error_details_prefix"> (Üksikasjad: </string>
+    <string name="error_details_suffix">)</string>
+</resources>

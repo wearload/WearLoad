@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">WearLoad</string>
+
+    <!-- MainActivity + -->
+    <string name="phone_not_connected">Teléfono no conectado</string>
+    <string name="connection_error">Error de conexión: %1$s</string>
+    <string name="permission_granted">Concedido</string>
+    <string name="permission_not_granted">No concedido</string>
+    <string name="permission_status">Permiso: %1$s</string>
+    <string name="version_info">Versión: %1$s (%2$d)</string>
+    <string name="about_app">Acerca de la aplicación</string>
+    <string name="confirm_install">Confirmar instalación</string>
+    <string name="permission_dump_status">Permiso DUMP: %1$s</string>
+
+    <!-- WearFileReceiverService + -->
+    <string name="wear_service_message_received">Mensaje recibido: %1$s</string>
+    <string name="wear_service_sync_started">Iniciando sincronización completa de aplicaciones.</string>
+    <string name="wear_service_error_getting_app_list">Error al obtener la lista de aplicaciones: %1$s</string>
+    <string name="wear_service_registry_sent">Se envió el registro de %1$d aplicaciones.</string>
+    <string name="wear_service_error_sending_registry">Error al enviar el registro: %1$s</string>
+    <string name="wear_service_error_apk_not_found">Error: APK no encontrado en DataItem.</string>
+    <string name="wear_service_error_package_name_not_found">Error: Nombre del paquete no encontrado en DataItem.</string>
+    <string name="wear_service_files_received">Se recibieron %1$d archivos para %2$s. Iniciando instalación…</string>
+    <string name="wear_service_error_file_not_found">Error: No se encontró el archivo apk_%1$d, su nombre o su tamaño.</string>
+    <string name="wear_service_error_file_count_mismatch">Error: El número de archivos recibidos no coincide con el esperado.</string>
+    <string name="wear_service_writing_file">Escribiendo archivo: %1$s</string>
+    <string name="wear_service_file_written_successfully">Archivo %1$s escrito correctamente.</string>
+    <string name="wear_service_all_files_transferred">Todos los archivos transferidos al instalador. Esperando resultado…</string>
+    <string name="wear_service_install_error">Error de instalación: %1$s</string>
+    <string name="wear_service_uninstall_attempt">Intentando desinstalar el paquete: %1$s</string>
+    <string name="wear_service_uninstall_request_sent">Solicitud de desinstalación para %1$s enviada.</string>
+    <string name="wear_service_error_uninstalling">Error al solicitar la desinstalación para %1$s: %2$s</string>
+
+    <!-- APK Export -->
+    <string name="wear_service_apk_export_started">Iniciando exportación de APK para %1$s…</string>
+    <string name="wear_service_apk_export_error_path">Error de exportación: No se pudo obtener la ruta del APK para %1$s. Asegúrese de que la aplicación tenga el permiso DUMP.</string>
+    <string name="wear_service_apk_export_error_copy">Error de exportación: No se pudo copiar el APK para %1$s.</string>
+    <string name="wear_service_apk_export_success">APK para %1$s enviado con éxito.</string>
+    <string name="wear_service_apk_export_error_send">Error de exportación: No se pudo enviar el APK para %1$s.</string>
+
+    <!-- InstallResultReceiver + -->
+    <string name="install_receiver_confirmation_required">Se requiere confirmación en el reloj…</string>
+    <string name="install_receiver_operation_uninstall">Desinstalar</string>
+    <string name="install_receiver_operation_install">Instalar</string>
+    <string name="install_receiver_status_success">%1$s exitoso.</string>
+    <string name="install_receiver_status_failure">%1$s falló.</string>
+    <string name="install_receiver_status_failure_aborted">%1$s abortado.</string>
+    <string name="install_receiver_status_failure_blocked">%1$s bloqueado.</string>
+    <string name="install_receiver_status_failure_conflict">Conflicto de paquetes.</string>
+    <string name="install_receiver_status_failure_incompatible">Aplicación no compatible.</string>
+    <string name="install_receiver_status_failure_invalid">APK no válido.</string>
+    <string name="install_receiver_status_failure_storage">Almacenamiento insuficiente.</string>
+    <string name="install_receiver_status_unknown_error">Error desconocido. Código: %1$d</string>
+    <string name="install_receiver_error_sending_result">No se pudo enviar el resultado al teléfono</string>
+    <string name="install_receiver_sending_message">Enviando mensaje al teléfono: %1$s</string>
+    <string name="install_receiver_error_sending_message">No se pudo enviar el mensaje al teléfono en la ruta %1$s</string>
+    <string name="install_receiver_tap_to_confirm">Toca para confirmar</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" />
+    </cloud-backup>
+    <device-to-device>
+        <exclude domain="root" />
+    </device-to-device>
+</data-extraction-rules>

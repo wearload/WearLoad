@@ -1,0 +1,247 @@
+<resources>
+    <!-- AppListItem + -->
+    <string name="app_list_item_delete_button">Löschen</string>
+
+    <!-- MainScreen + -->
+    <string name="app_name">WearLoad</string>
+    <string name="wear_installer_title">WearLoad</string>
+    <string name="installed_tab">Installiert</string>
+    <string name="files_tab">Dateien</string>
+    <string name="select_file_button">Datei auswählen</string>
+    <string name="refresh_list_button">Liste aktualisieren</string>
+    <string name="app_list_empty">App-Liste ist leer.</string>
+    <string name="label_installed">Installiert</string>
+    <string name="label_version">Version</string>
+
+    <!-- SettingsScreen + -->
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_interface_title">Oberfläche</string>
+    <string name="settings_decrease_font_size_button">-</string>
+    <string name="settings_increase_font_size_button">+</string>
+    <string name="back_button_content_description">Zurück</string>
+    <string name="font_size_text">Schriftgröße</string>
+    <string name="settings_logs_on_off_title">Protokolle auf dem Hauptbildschirm anzeigen</string>
+    <string name="useful_links_title">Nützliche Links</string>
+    <string name="fourpda_thread_link_text">↪ 4PDA.</string>
+    <string name="xda_thread_link_text">↪ XDA.</string>
+    <string name="settings_licenses_title">Lizenzvereinbarungen</string>
+    <string name="settings_licenses_content">Die Software wird „wie besehen“ ohne Gewährleistungen zur Verfügung gestellt. Der Autor haftet nicht für Schäden, die aus der Nutzung oder der Unmöglichkeit der Nutzung der Software entstehen.</string>
+    <string name="settings_buy_coffee_title">Kauf mir einen Kaffee</string>
+    <string name="settings_paypal_button">PayPal</string>
+    <string name="settings_version_info">Version %1$s (%2$d)</string>
+    <string name="friends_link_text">Keddnyo GitHub</string>
+
+    <!-- FileProcessor + -->
+    <string name="file_processor_cant_get_package_name">Paketname konnte nicht aus APK abgerufen werden.</string>
+    <string name="file_processor_cant_check_file">Datei konnte nicht überprüft werden, Senden abgebrochen.</string>
+    <string name="file_processor_error_processing_file">Fehler bei der Verarbeitung der Datei: %1$s</string>
+    <string name="file_processor_unpacking_archive">Archiv wird entpackt…</string>
+    <string name="file_processor_found_apks">%1$d APKs gefunden. Dateien zum Installieren auswählen.</string>
+    <string name="file_processor_no_apks_in_archive">Keine APKs im Archiv gefunden.</string>
+    <string name="file_processor_error_unpacking">Entpackfehler: %1$s</string>
+    <string name="file_processor_error_parsing_apk">APK-Analysefehler: %1$s</string>
+    <string name="file_processor_error_getting_file_path">Fehler beim Abrufen des Dateipfads: %1$s</string>
+
+    <!-- MainActivity + -->
+    <string name="main_activity_requesting_manage_external_storage">Anforderung der MANAGE_EXTERNAL_STORAGE-Berechtigung.</string>
+    <string name="main_activity_no_apk_selected_in_archive">Keine APK im Archiv ausgewählt.</string>
+    <string name="main_activity_cant_get_package_name">Paketname konnte nicht aus APK abgerufen werden.</string>
+    <string name="main_activity_cant_check_files_from_archive">Dateien aus dem Archiv konnten nicht überprüft werden.</string>
+    <string name="main_activity_error_cant_get_package_name_for_sending">Fehler: Paketname zum Senden konnte nicht abgerufen werden.</string>
+    <string name="main_activity_error_cant_get_path_to_file_for_sending">Fehler: Dateipfad zum Senden konnte nicht abgerufen werden.</string>
+
+    <!-- WearableConnector + -->
+    <string name="wear_connector_registry_received">Registrierung von %1$d Apps erhalten.</string>
+    <string name="wear_connector_error_saving_icon">Fehler beim Speichern des Symbols für %1$s: %2$s</string>
+    <string name="wear_connector_error_processing_card">Fehler bei der Verarbeitung der Karte für %1$s: %2$s</string>
+    <string name="wear_connector_unknown_message">Unbekannte Nachricht erhalten: %1$s</string>
+    <string name="wear_connector_no_connected_devices">Keine verbundenen Geräte.</string>
+    <string name="wear_connector_error_sync_request">Synchronisierungsanforderungsfehler: %1$s</string>
+    <string name="wear_connector_request_delete">Löschung von %1$s wird angefordert…</string>
+    <string name="wear_connector_error_deleting">Löschfehler: %1$s</string>
+    <string name="wear_connector_file_not_found">Datei nicht gefunden.</string>
+    <string name="wear_connector_preparing_to_send_file">Vorbereitung zum Senden der Datei %1$s für Paket %2$s…</string>
+    <string name="wear_connector_error_no_connected_devices">Fehler: Keine verbundenen Geräte</string>
+    <string name="wear_connector_adding_file">Datei wird hinzugefügt: %1$s, Größe: %2$d</string>
+    <string name="wear_connector_sending_data_item_single_file">DataItem mit 1 Datei wird gesendet…</string>
+    <string name="wear_connector_file_sent_successfully">Datei erfolgreich gesendet.</string>
+    <string name="wear_connector_error_sending">Sendefehler: %1$s</string>
+    <string name="wear_connector_no_files_selected">Keine Dateien ausgewählt.</string>
+    <string name="wear_connector_preparing_to_send_multiple_files">Vorbereitung zum Senden von %1$d Dateien für Paket %2$s…</string>
+    <string name="wear_connector_error_getting_file_size">Fehler: Dateigröße für %1$s konnte nicht abgerufen werden</string>
+    <string name="wear_connector_sending_data_item_multiple_files">DataItem mit %1$d Dateien wird gesendet…</string>
+
+    <string name="developer_profile_link_4pda_text">Entwicklerprofil 4PDA</string>
+    <string name="developer_profile_link_xda_text">Entwicklerprofil XDA</string>
+    <string name="instructions_title">Anweisungen</string>
+    <string name="instruction_step_1">1. Installieren Sie die WearLoad (Watch) App auf Ihrer Uhr.</string>
+    <string name="instruction_step_2">2. Drücken Sie beim ersten Start auf der Uhr auf Berechtigungen. Wenn Ihr Modell dies zulässt, wird ein Dialogfeld angezeigt. Wenn nicht, verwenden Sie die ADB-Methode.</string>
+    <string name="instruction_step_2_1">2.1. ADB-Befehl:</string>
+    <string name="instruction_step_2_1_command">appops set com.serhio.wearload REQUEST_INSTALL_PACKAGES allow</string>
+    <string name="instruction_step_3">3. Wählen Sie auf Ihrem Telefon eine Datei aus (.apk / .apks / .zip).</string>
+    <string name="instruction_step_4">4. Bestätigen Sie die Installation auf der Uhr - fertig.</string>
+    <string name="open_in_4pda_client">In 4PDA-Client öffnen</string>
+    <string name="open_in_browser">Im Browser öffnen</string>
+    <string name="about_title">Über</string>
+    <string name="about_content">Die Installation von Apps auf Wear OS war noch nie so einfach =)</string>
+
+    <!-- LogView + -->
+    <string name="wear_installer_logs">WearLoad-Protokolle</string>
+    <string name="copy_button_content_description">Kopieren</string>
+    <string name="clear_button_content_description">Löschen</string>
+    <string name="log_is_empty">Protokoll ist leer</string>
+
+    <!-- FileManagerScreen + -->
+    <string name="file_manager_empty_list">Die Liste ist leer, möglicherweise ist ein Scan erforderlich.</string>
+    <string name="file_manager_select_file">Auswählen</string>
+    <string name="file_manager_delete_file">Löschen</string>
+    <string name="file_manager_delete_confirmation_title">Bestätigung</string>
+    <string name="file_manager_delete_confirmation_message">Möchten Sie diese Datei wirklich löschen?</string>
+    <string name="file_manager_button_yes">Ja</string>
+    <string name="file_manager_button_no">Nein</string>
+    <string name="file_manager_button_ok">OK</string>
+    <string name="file_manager_open_folder_with">Ordner öffnen mit…</string>
+    <string name="file_manager_no_app_to_open_folder">Keine App zum Öffnen des Ordners gefunden</string>
+    <string name="file_manager_select_file_description">Datei auswählen</string>
+    <string name="file_manager_delete_file_description">Datei löschen</string>
+    <string name="file_manager_share_file_description">Datei teilen</string>
+    <string name="file_manager_share_file_with">Datei teilen mit…</string>
+    <string name="file_manager_error_sharing_file">Fehler beim Teilen der Datei</string>
+    <string name="watch_status_not_installed">Nicht installiert</string>
+    <string name="watch_status_installed">Installiert</string>
+    <string name="watch_status_update_available">Update verfügbar</string>
+    <string name="settings_display_file_size_title">Dateigröße anzeigen</string>
+    <string name="settings_image_preview_size_title">Vorschaugröße des Bildes</string>
+    <string name="settings_decrease_image_preview_size_button">-</string>
+    <string name="settings_increase_image_preview_size_button">+</string>
+
+        <!-- FileManagerViewModel -->
+    <string name="file_manager_vm_cache_cleared">%1$d temporäre Dateien aus dem Cache gelöscht.</string>
+    <string name="file_manager_vm_error_clearing_cache">Fehler beim Leeren des Caches: %1$s</string>
+    <string name="file_manager_vm_loading_cached_files">Zwischengespeicherte Dateien zum Vergleich werden geladen…</string>
+    <string name="file_manager_vm_loaded_cached_files">%1$d zwischengespeicherte Dateien zum Vergleich geladen.</string>
+    <string name="file_manager_vm_scanning_filesystem">Dateisystem-Scan wird gestartet…</string>
+    <string name="file_manager_vm_found_potential_files">%1$d potenzielle Dateien gefunden. Analyse läuft…</string>
+    <string name="file_manager_vm_added_new_apps">%1$d neue Apps hinzugefügt.</string>
+    <string name="file_manager_vm_updated_apps">%1$d Apps aktualisiert.</string>
+    <string name="file_manager_vm_deleted_apps">%1$d Apps gelöscht.</string>
+    <string name="file_manager_vm_app_list_actual">Die App-Liste ist auf dem neuesten Stand.</string>
+    <string name="file_manager_vm_analysis_finished">Analyse abgeschlossen. %1$d Apps gefunden.</string>
+    <string name="file_manager_vm_file_deleted">Datei gelöscht: %1$s</string>
+    <string name="file_manager_vm_file_not_deleted_from_disk">Fehler beim Löschen der Datei von der Festplatte (möglicherweise bereits gelöscht). Datensatz aus der Datenbank gelöscht: %1$s</string>
+    <string name="file_manager_vm_error_deleting_file">Fehler beim Löschen der Datei: %1$s</string>
+    <string name="file_manager_vm_analysis_progress">Analyse</string>
+    <string name="file_manager_vm_analysis_summary">Analyse abgeschlossen. Hinzugefügt: %1$d, Aktualisiert: %2$d, Fehler: %3$d</string>
+    <string name="file_manager_vm_analysis_finished_prefix">Analyse abgeschlossen. </string>
+    <string name="file_manager_vm_analysis_added">Hinzugefügt: %1$d</string>
+    <string name="file_manager_vm_analysis_updated">Aktualisiert: %1$d</string>
+    <string name="file_manager_vm_analysis_errors">Fehler: %1$d</string>
+    <string name="file_manager_vm_analysis_skipped">Übersprungen: %1$d</string>
+
+    <string name="file_manager_vm_error_invalid_zip">Fehler: Ungültiges ZIP-Archivformat: %1$s</string>
+    <string name="file_manager_vm_error_reading_zip">Fehler: Archiv %1$s konnte nicht gelesen werden. Es ist möglicherweise beschädigt oder nicht vollständig heruntergeladen.</string>
+
+    <!-- InstallConfirmationDialog + -->
+    <string name="install_confirmation_warning">Warnung</string>
+    <string name="install_confirmation_title">Installationsbestätigung</string>
+    <string name="install_confirmation_file">Datei: %1$s\n</string>
+    <string name="install_confirmation_format">Format: %1$s\n</string>
+    <string name="install_confirmation_target_sdk">Ziel-SDK (schnell): %1$s\n</string>
+    <string name="install_confirmation_min_sdk">Min SDK (Manifest): %1$s\n</string>
+    <string name="install_confirmation_target_sdk_from_manifest">Ziel-SDK (Manifest): %1$s\n</string>
+    <string name="install_confirmation_fallback_parser">\n(Alternativer Parser verwendet)\n</string>
+    <string name="install_confirmation_wsl_warning">\n\nDies ist ein altes Zifferblattformat (WSL). Die Installation wird auf neueren Versionen von Wear OS höchstwahrscheinlich fehlschlagen. Trotzdem fortfahren?</string>
+    <string name="install_confirmation_continue_button">Fortsetzen</string>
+    <string name="install_confirmation_install_button">Installieren</string>
+    <string name="install_confirmation_cancel_button">Abbrechen</string>
+
+    <!-- ApkSelectionDialog + -->
+    <string name="apk_selection_title">Zu installierende APK auswählen</string>
+    <string name="apk_selection_cancel_button">Abbrechen</string>
+        <string name="apk_selection_install_button">Installieren</string>
+    
+        <string name="settings_watch_client_title">Watch-Client</string>
+    <string name="settings_companion_checking">Suche nach Begleiter-App...</string>
+    <string name="settings_companion_found">Begleiter-App gefunden. Sie können versuchen, die APK mit der von WearLoad angebotenen Standardmethode zu aktualisieren.</string>
+    <string name="settings_companion_update_button">WearLoad aktualisieren</string>
+    <string name="settings_companion_not_found">Begleiter-App nicht in der Liste der installierten Anwendungen gefunden.</string>
+        <string name="adb_install_description">Verwenden Sie ADB, um Berechtigungen zu installieren, zu aktualisieren oder zu erteilen. Dies ist eine alternative, fortgeschrittenere Methode, die sich jedoch in der Testphase befindet!</string>
+        <string name="adb_alternative_button">Alternative (ADB)</string>
+        <string name="save_apk_description">Speichern Sie die Begleit-APK-Datei im Speicher des Telefons, um sie auf andere Weise zu installieren.</string>
+        <string name="youtube_link_text">↪ YouTube</string>
+            <string name="expand_button_content_description">Erweitern</string>
+        
+            <!-- AdbScreen -->
+            <string name="adb_settings_title">Einrichtung über ADB</string>
+            <string name="exit_button_description">Beenden</string>
+            <string name="adb_connection_title">Verbindung über ADB</string>
+            <string name="adb_connection_description">Mit dieser Funktion können Sie Anwendungen (.apk) über Wi-Fi mithilfe von drahtlosem Debugging direkt auf Ihrer Uhr installieren.</string>
+            <string name="new_connection_instruction">Wenn Sie sich zum ersten Mal mit diesem Gerät verbinden, wählen Sie \'Neue Verbindung\'. Sie müssen \'Drahtloses Debugging\' im Entwicklermenü Ihrer Uhr aktivieren und den Anweisungen folgen.</string>
+            <string name="new_connection_button">Neue Verbindung (Kopplung)</string>
+            <string name="direct_connection_instruction">Wenn Sie bereits gekoppelt haben oder manuell eine Verbindung herstellen möchten, wählen Sie \'Direkte Verbindung\'. Stellen Sie sicher, dass \'Drahtloses Debugging\' auf Ihrer Uhr aktiviert ist.</string>
+            <string name="direct_connection_button">Direkte Verbindung</string>
+            <string name="pairing_step_1_title">Schritt 1: Kopplung</string>
+            <string name="pairing_step_1_instruction">Geben Sie die IP-Adresse und den Port ein, die auf dem Bildschirm der Uhr angezeigt werden. Sie können auf \'Scannen\' klicken, um sie automatisch zu finden.</string>
+            <string name="ip_address_label">IP-Adresse</string>
+            <string name="port_label">Port</string>
+            <string name="scan_for_pairing_button">Nach Kopplung suchen</string>
+            <string name="enter_pairing_code_instruction">Geben Sie nach dem Scannen oder der manuellen Eingabe den 6-stelligen Kopplungscode vom Bildschirm der Uhr ein.</string>
+            <string name="pairing_code_label">Kopplungscode</string>
+            <string name="perform_pairing_button">Kopplung durchführen</string>
+            <string name="connection_step_2_title">Schritt 2: Verbindung</string>
+            <string name="connection_step_2_instruction_1">Jetzt müssen Sie eine Verbindung herstellen. Wenn Sie gerade gekoppelt haben, ist die IP-Adresse wahrscheinlich dieselbe, aber der Port hat sich geändert.</string>
+            <string name="connection_step_2_instruction_2">Auf der Uhr sehen Sie im Menü \"Drahtloses Debugging\" unter dem Schalter die IP-Adresse und den Port für die Verbindung. Geben Sie sie unten ein.</string>
+            <string name="connect_button">Verbinden</string>
+            <string name="install_step_3_title">Schritt 3: Installation und Einrichtung</string>
+            <string name="install_step_3_instruction_1">Wir installieren nun automatisch den Client auf Ihrer Uhr und erteilen ihm die erforderlichen Berechtigungen. Drücken Sie einfach die Schaltfläche unten.</string>
+            <string name="installation_progress_text">Installation läuft: </string>
+            <string name="install_step_3_instruction_2">Drücken Sie die Schaltfläche unten, um zu starten.</string>
+            <string name="install_and_setup_button">Installieren und einrichten</string>
+            <string name="setup_finished_title">Einrichtung abgeschlossen!</string>
+            <string name="setup_finished_description">Sie können den Client jetzt auf Ihrer Uhr verwenden, um Anwendungen zu installieren.</string>
+                <string name="finish_button">Fertig</string>
+            
+                <!-- AdbViewModel -->
+                <string name="pairing_success_message">Kopplung erfolgreich! Geben Sie nun den Port für die Verbindung ein.</string>
+                <string name="pairing_error_message">Kopplungsfehler. Überprüfen Sie Daten, Code und versuchen Sie es erneut. Möglicherweise ist ein Timeout aufgetreten.</string>
+                <string name="ip_port_not_specified_error">IP-Adresse oder Port nicht angegeben.</string>
+                <string name="connecting_to_device_message">Verbindung zu %1$s:%2$d wird hergestellt...</string>
+                <string name="connection_stable_message">Verbindung stabil. Fortfahren mit der Installation.</string>
+                <string name="connection_error_timeout_message">Verbindungsfehler. Überprüfen Sie IP, Port und Geräteverfügbarkeit. Möglicherweise ist ein Timeout aufgetreten.</string>
+                <string name="connection_error_pairing_required">Verbindungsfehler: Kopplung erforderlich. Bitte kehren Sie zum vorherigen Schritt zurück und wählen Sie \'Neue Verbindung (Kopplung)\'.</string>
+                <string name="connection_error_generic">Verbindungsfehler: %1$s. Überprüfen Sie IP, Port und Geräteverfügbarkeit.</string>
+                <string name="installation_start_message">Installation wird gestartet...</string>
+                <string name="installation_retry_message">Wiederhole Installation (%1$d/%2$d)...</string>
+                <string name="reconnect_failed_message">Wiederverbindung für die Installation fehlgeschlagen.</string>
+                <string name="reconnecting_for_install_message">Wiederverbindung für die Installation wird hergestellt...</string>
+                <string name="reconnect_success_continue_install_message">Wiederverbindung erfolgreich. Installation wird fortgesetzt...</string>
+                <string name="installation_error_retry_message">Installationsfehler. Wiederhole in 2 Sekunden...</string>
+                <string name="installation_error_generic">Installationsfehler: %1$s.</string>
+                <string name="installation_complete_granting_permissions_message">Installation abgeschlossen. Berechtigungen werden erteilt...</string>
+                <string name="grant_permission_error_message">Fehler beim Erteilen der Berechtigung: %1$s.</string>
+                <string name="permission_granted_checking_message">Installationsberechtigung erteilt. Überprüfung läuft...</string>
+                <string name="permission_check_timeout_message">Timeout bei der Überprüfung der Installationsberechtigung. Gerät reagiert möglicherweise nicht.</string>
+                <string name="all_permissions_granted_setup_complete_message">Alle Berechtigungen erteilt und überprüft. Einrichtung abgeschlossen!</string>
+                <string name="permission_not_confirmed_message">Installationsberechtigung nach Erteilung nicht bestätigt.</string>
+                    <string name="critical_error_message">Kritischer Fehler: %1$s</string>
+                    <string name="unknown_error_message">Unbekannter Fehler.</string>
+                        <string name="timeout_operation_message">Zeitüberschreitung der Operation.</string>
+                    
+                        <!-- Generic labels -->
+                        <string name="label_size_with_colon">Größe: </string>
+                        <string name="label_downloaded">Heruntergeladen</string>
+
+                        <!-- SettingsScreen new display options -->
+                        <string name="settings_display_version_title">Version anzeigen</string>
+                        <string name="settings_display_package_name_title">Paketnamen anzeigen</string>
+                        <string name="settings_display_date_time_title">Datum und Uhrzeit anzeigen</string>
+                        <string name="settings_display_label_title">Beschriftung anzeigen (Titel)</string>
+
+                        <!-- DataLayerListenerService -->
+                        <string name="error_prefix">Fehler: </string>
+                        <string name="success_prefix">Erfolg: </string>
+                        <string name="mediastore_create_error">Neue MediaStore-Eintrag konnte nicht erstellt werden.</string>
+                        <string name="output_stream_error">Ausgabestream konnte nicht abgerufen werden.</string>
+                        <string name="error_details_prefix"> (Details: </string>
+                        <string name="error_details_suffix">)</string>
+                    </resources>

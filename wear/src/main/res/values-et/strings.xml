@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">WearLoad</string>
+
+    <!-- MainActivity + -->
+    <string name="phone_not_connected">Telefon pole ühendatud</string>
+    <string name="connection_error">Ühenduse viga: %1$s</string>
+    <string name="permission_granted">Antud</string>
+    <string name="permission_not_granted">Andmata</string>
+    <string name="permission_status">Luba: %1$s</string>
+    <string name="permission_dump_status">DUMP luba: %1$s</string>
+    <string name="version_info">Versioon: %1$s (%2$d)
+</string>
+    <string name="about_app">Teave rakenduse kohta</string>
+    <string name="confirm_install">Kinnita installimine</string>
+
+    <!-- WearFileReceiverService + -->
+    <string name="wear_service_message_received">Sõnum vastu võetud: %1$s</string>
+    <string name="wear_service_sync_started">Alustan rakenduste täielikku sünkroonimist.</string>
+    <string name="wear_service_error_getting_app_list">Rakenduste loendi hankimise viga: %1$s</string>
+    <string name="wear_service_registry_sent">Saadetud %1$d rakenduse register.</string>
+    <string name="wear_service_error_sending_registry">Registri saatmise viga: %1$s</string>
+    <string name="wear_service_error_apk_not_found">Viga: APK-sid ei leitud DataItemist.</string>
+    <string name="wear_service_error_package_name_not_found">Viga: Paketi nime ei leitud DataItemist.</string>
+    <string name="wear_service_files_received">Vastu võetud %1$d faili %2$s jaoks. Alustan installimist…</string>
+    <string name="wear_service_error_file_not_found">Viga: Faili apk_%1$d, selle nime või suurust ei leitud.</string>
+    <string name="wear_service_error_file_count_mismatch">Viga: Vastuvõetud failide arv ei vasta oodatule.</string>
+    <string name="wear_service_writing_file">Faili kirjutamine: %1$s</string>
+    <string name="wear_service_file_written_successfully">Fail %1$s edukalt kirjutatud.</string>
+    <string name="wear_service_all_files_transferred">Kõik failid on installijale edastatud. Ootan tulemust…</string>
+    <string name="wear_service_install_error">Installimise viga: %1$s</string>
+    <string name="wear_service_uninstall_attempt">Püüan desinstallida paketti: %1$s</string>
+    <string name="wear_service_uninstall_request_sent">Desinstallimise taotlus %1$s jaoks saadetud.</string>
+    <string name="wear_service_error_uninstalling">Viga desinstallimise taotlemisel %1$s jaoks: %2$s</string>
+
+    <!-- APK Export -->
+    <string name="wear_service_apk_export_started">Alustatud APK eksporti %1$s jaoks…</string>
+    <string name="wear_service_apk_export_error_path">Ekspordi viga: Ei saanud APK teed %1$s jaoks. Veenduge, et rakendusel on DUMP luba.</string>
+    <string name="wear_service_apk_export_error_copy">Ekspordi viga: Ei saanud APK-d kopeerida %1$s jaoks.</string>
+    <string name="wear_service_apk_export_success">APK %1$s jaoks edukalt saadetud.</string>
+    <string name="wear_service_apk_export_error_send">Ekspordi viga: Ei saanud APK-d saata %1$s jaoks.</string>
+
+    <!-- InstallResultReceiver + -->
+    <string name="install_receiver_confirmation_required">Kinnitus vajalik kellal…</string>
+    <string name="install_receiver_operation_uninstall">Desinstalli</string>
+    <string name="install_receiver_operation_install">Installi</string>
+    <string name="install_receiver_status_success">%1$s edukas.</string>
+    <string name="install_receiver_status_failure">%1$s ebaõnnestus.</string>
+    <string name="install_receiver_status_failure_aborted">%1$s katkestati.</string>
+    <string name="install_receiver_status_failure_blocked">%1$s blokeeriti.</string>
+    <string name="install_receiver_status_failure_conflict">Paketi konflikt.</string>
+    <string name="install_receiver_status_failure_incompatible">Rakendus ei ühildu.</string>
+    <string name="install_receiver_status_failure_invalid">Kehtetu APK.</string>
+    <string name="install_receiver_status_failure_storage">Ebapiisav salvestusruum.</string>
+    <string name="install_receiver_status_unknown_error">Tundmatu viga. Kood: %1$d</string>
+    <string name="install_receiver_error_sending_result">Tulemuse telefoni saatmine ebaõnnestus</string>
+    <string name="install_receiver_sending_message">Sõnumi saatmine telefoni: %1$s</string>
+    <string name="install_receiver_error_sending_message">Sõnumi saatmine telefoni teele %1$s ebaõnnestus</string>
+    <string name="install_receiver_tap_to_confirm">Puuduta kinnitamiseks</string>
+</resources>

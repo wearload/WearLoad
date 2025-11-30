@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">WearLoad</string>
+
+    <!-- MainActivity + -->
+    <string name="phone_not_connected">Phone not connected</string>
+    <string name="connection_error">Connection error: %1$s</string>
+    <string name="permission_granted">Granted</string>
+    <string name="permission_not_granted">Not granted</string>
+    <string name="permission_status">Permission: %1$s</string>
+    <string name="permission_dump_status">DUMP Permission: %1$s</string>
+    <string name="version_info">Version: %1$s (%2$d)\n</string>
+    <string name="about_app">About app</string>
+    <string name="confirm_install">Confirm install</string>
+
+    <!-- WearFileReceiverService + -->
+    <string name="wear_service_message_received">Message received: %1$s</string>
+    <string name="wear_service_sync_started">Starting full app sync.</string>
+    <string name="wear_service_error_getting_app_list">Error getting app list: %1$s</string>
+    <string name="wear_service_registry_sent">Registry of %1$d apps sent.</string>
+    <string name="wear_service_error_sending_registry">Error sending registry: %1$s</string>
+    <string name="wear_service_error_apk_not_found">Error: APKs not found in DataItem.</string>
+    <string name="wear_service_error_package_name_not_found">Error: Package name not found in DataItem.</string>
+    <string name="wear_service_files_received">Received %1$d files for %2$s. Starting installation…</string>
+    <string name="wear_service_error_file_not_found">Error: File apk_%1$d, its name or size not found.</string>
+    <string name="wear_service_error_file_count_mismatch">Error: Received file count does not match expected.</string>
+    <string name="wear_service_writing_file">Writing file: %1$s</string>
+    <string name="wear_service_file_written_successfully">File %1$s written successfully.</string>
+    <string name="wear_service_all_files_transferred">All files transferred to the installer. Awaiting result…</string>
+    <string name="wear_service_install_error">Installation error: %1$s</string>
+    <string name="wear_service_uninstall_attempt">Attempting to uninstall package: %1$s</string>
+    <string name="wear_service_uninstall_request_sent">Uninstall request for %1$s sent.</string>
+    <string name="wear_service_error_uninstalling">Error requesting uninstall for %1$s: %2$s</string>
+
+    <!-- APK Export -->
+    <string name="wear_service_apk_export_started">Started APK export for %1$s…</string>
+    <string name="wear_service_apk_export_error_path">Export error: Could not get APK path for %1$s. Make sure the app has DUMP permission.</string>
+    <string name="wear_service_apk_export_error_copy">Export error: Could not copy APK for %1$s.</string>
+    <string name="wear_service_apk_export_success">APK for %1$s sent successfully.</string>
+    <string name="wear_service_apk_export_error_send">Export error: Could not send APK for %1$s.</string>
+
+    <!-- InstallResultReceiver + -->
+    <string name="install_receiver_confirmation_required">Confirmation required on watch…</string>
+    <string name="install_receiver_operation_uninstall">Uninstall</string>
+    <string name="install_receiver_operation_install">Install</string>
+    <string name="install_receiver_status_success">%1$s successful.</string>
+    <string name="install_receiver_status_failure">%1$s failed.</string>
+    <string name="install_receiver_status_failure_aborted">%1$s aborted.</string>
+    <string name="install_receiver_status_failure_blocked">%1$s blocked.</string>
+    <string name="install_receiver_status_failure_conflict">Package conflict.</string>
+    <string name="install_receiver_status_failure_incompatible">App not compatible.</string>
+    <string name="install_receiver_status_failure_invalid">Invalid APK.</string>
+    <string name="install_receiver_status_failure_storage">Not enough storage.</string>
+    <string name="install_receiver_status_unknown_error">Unknown error. Code: %1$d</string>
+    <string name="install_receiver_error_sending_result">Failed to send result to phone</string>
+    <string name="install_receiver_sending_message">Sending message to phone: %1$s</string>
+    <string name="install_receiver_error_sending_message">Failed to send message to phone on path %1$s</string>
+    <string name="install_receiver_tap_to_confirm">Tap to confirm</string>
+</resources>

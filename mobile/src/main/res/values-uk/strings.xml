@@ -1,0 +1,253 @@
+<resources>
+    <!-- AppListItem + -->
+    <string name="app_list_item_delete_button">Видалити</string>
+
+    <!-- MainScreen + -->
+    <string name="app_name">WearLoad</string>
+    <string name="wear_installer_title">WearLoad</string>
+    <string name="installed_tab">Встановлені</string>
+    <string name="files_tab">Файли</string>
+    <string name="select_file_button">Вибрати файл</string>
+    <string name="refresh_list_button">Оновити список</string>
+    <string name="app_list_empty">Список програм порожній.</string>
+    <string name="label_installed">Встановлено</string>
+    <string name="label_version">Версія</string>
+
+    <!-- SettingsScreen + -->
+    <string name="settings_title">Налаштування</string>
+    <string name="settings_interface_title">Інтерфейс</string>
+    <string name="settings_decrease_font_size_button">-</string>
+    <string name="settings_increase_font_size_button">+</string>
+    <string name="back_button_content_description">Назад</string>
+    <string name="font_size_text">Розмір шрифту</string>
+    <string name="settings_logs_on_off_title">Показувати логи на головному екрані</string>
+    <string name="useful_links_title">Корисні посилання</string>
+    <string name="fourpda_thread_link_text">↪ 4PDA.</string>
+    <string name="xda_thread_link_text">↪ XDA.</string>
+    <string name="settings_licenses_title">Ліцензійні угоди</string>
+    <string name="settings_licenses_content">Програмне забезпечення надається «як є» без гарантій. Автор не несе відповідальності за будь-які збитки, що виникли внаслідок використання або неможливості використання програмного забезпечення.</string>
+    <string name="settings_buy_coffee_title">Пригостити кавою</string>
+    <string name="settings_paypal_button">PayPal</string>
+    <string name="settings_version_info">Версія %1$s (%2$d)</string>
+    <string name="friends_link_text">Keddnyo GitHub</string>
+
+    <!-- FileProcessor + -->
+    <string name="file_processor_cant_get_package_name">Не вдалося отримати назву пакета з APK.</string>
+    <string name="file_processor_cant_check_file">Не вдалося перевірити файл, надсилання скасовано.</string>
+    <string name="file_processor_error_processing_file">Помилка обробки файлу: %1$s</string>
+    <string name="file_processor_unpacking_archive">Розпакування архіву…</string>
+    <string name="file_processor_found_apks">Знайдено %1$d APK. Виберіть файли для встановлення.</string>
+    <string name="file_processor_no_apks_in_archive">В архіві не знайдено файлів APK.</string>
+    <string name="file_processor_error_unpacking">Помилка розпакування: %1$s</string>
+    <string name="file_processor_error_parsing_apk">Помилка аналізу APK: %1$s</string>
+    <string name="file_processor_error_getting_file_path">Помилка отримання шляху до файлу: %1$s</string>
+
+    <!-- MainActivity + -->
+    <string name="main_activity_requesting_manage_external_storage">Запит дозволу MANAGE_EXTERNAL_STORAGE.</string>
+    <string name="main_activity_no_apk_selected_in_archive">В архіві не вибрано жодного APK.</string>
+    <string name="main_activity_cant_get_package_name">Не вдалося отримати назву пакета з APK.</string>
+    <string name="main_activity_cant_check_files_from_archive">Не вдалося перевірити файли з архіву.</string>
+    <string name="main_activity_error_cant_get_package_name_for_sending">Помилка: Не вдалося отримати назву пакета для надсилання.</string>
+    <string name="main_activity_error_cant_get_path_to_file_for_sending">Помилка: Не вдалося отримати шлях до файлу для надсилання.</string>
+
+    <!-- WearableConnector + -->
+    <string name="wear_connector_registry_received">Отримано реєстр з %1$d програм.</string>
+    <string name="wear_connector_error_saving_icon">Помилка збереження іконки для %1$s: %2$s</string>
+    <string name="wear_connector_error_processing_card">Помилка обробки картки для %1$s: %2$s</string>
+    <string name="wear_connector_unknown_message">Отримано невідоме повідомлення: %1$s</string>
+    <string name="wear_connector_no_connected_devices">Немає підключених пристроїв.</string>
+    <string name="wear_connector_error_sync_request">Помилка запиту синхронізації: %1$s</string>
+    <string name="wear_connector_request_delete">Запит на видалення %1$s…</string>
+    <string name="wear_connector_error_deleting">Помилка видалення: %1$s</string>
+    <string name="wear_connector_file_not_found">Файл не знайдено.</string>
+    <string name="wear_connector_preparing_to_send_file">Підготовка до надсилання файлу %1$s для пакета %2$s…</string>
+    <string name="wear_connector_error_no_connected_devices">Помилка: Немає підключених пристроїв</string>
+    <string name="wear_connector_adding_file">Додавання файлу: %1$s, розмір: %2$d</string>
+    <string name="wear_connector_sending_data_item_single_file">Надсилання DataItem з 1 файлом…</string>
+    <string name="wear_connector_file_sent_successfully">Файл успішно надіслано.</string>
+    <string name="wear_connector_error_sending">Помилка надсилання: %1$s</string>
+    <string name="wear_connector_no_files_selected">Файли не вибрано.</string>
+    <string name="wear_connector_preparing_to_send_multiple_files">Підготовка до надсилання %1$d файлів для пакета %2$s…</string>
+    <string name="wear_connector_error_getting_file_size">Помилка: Не вдалося отримати розмір файлу для %1$s</string>
+    <string name="wear_connector_sending_data_item_multiple_files">Надсилання DataItem з %1$d файлами…</string>
+
+    <string name="developer_profile_link_4pda_text">Профіль розробника 4PDA</string>
+    <string name="developer_profile_link_xda_text">Профіль розробника XDA</string>
+    <string name="instructions_title">Інструкції</string>
+    <string name="instruction_step_1">1. Встановіть програму WearLoad (Watch) на годинник.</string>
+    <string name="instruction_step_2">2. При першому запуску на годиннику натисніть Дозволи, і якщо ваша модель це дозволяє, ви побачите діалогове вікно, якщо ні, то використовуйте метод ADB.</string>
+    <string name="instruction_step_2_1">2.1. Команда ADB:</string>
+    <string name="instruction_step_2_1_command">appops set com.serhio.wearload REQUEST_INSTALL_PACKAGES allow</string>
+    <string name="instruction_step_3">3. На телефоні виберіть файл (.apk / .apks / .zip).</string>
+    <string name="instruction_step_4">4. Підтвердьте встановлення на годиннику - все готово.</string>
+    <string name="open_in_4pda_client">Відкрити в клієнті 4PDA</string>
+    <string name="open_in_browser">Відкрити в браузері</string>
+    <string name="about_title">Про програму</string>
+    <string name="about_content">Встановлення програм на Wear OS ще ніколи не було таким простим =)</string>
+
+    <!-- LogView + -->
+    <string name="wear_installer_logs">Журнали WearLoad</string>
+    <string name="copy_button_content_description">Копіювати</string>
+    <string name="clear_button_content_description">Очистити</string>
+    <string name="log_is_empty">Журнал порожній</string>
+
+    <!-- FileManagerScreen + -->
+    <string name="file_manager_empty_list">Список порожній, може знадобитися сканування.</string>
+    <string name="file_manager_select_file">Вибрати</string>
+    <string name="file_manager_delete_file">Видалити</string>
+    <string name="file_manager_delete_confirmation_title">Підтвердження</string>
+    <string name="file_manager_delete_confirmation_message">Ви впевнені, що хочете видалити цей файл?</string>
+    <string name="file_manager_button_yes">Так</string>
+    <string name="file_manager_button_no">Ні</string>
+    <string name="file_manager_button_ok">OK</string>
+    <string name="file_manager_open_folder_with">Відкрити папку за допомогою…</string>
+    <string name="file_manager_no_app_to_open_folder">Не знайдено програми, щоб відкрити папку</string>
+    <string name="file_manager_select_file_description">Вибрати файл</string>
+    <string name="file_manager_delete_file_description">Видалити файл</string>
+    <string name="file_manager_share_file_description">Поділитися файлом</string>
+    <string name="file_manager_share_file_with">Поділитися файлом за допомогою…</string>
+    <string name="file_manager_error_sharing_file">Помилка при надсиланні файлу</string>
+    <string name="watch_status_not_installed">Не встановлено</string>
+    <string name="watch_status_installed">Встановлено</string>
+    <string name="watch_status_update_available">Доступне оновлення</string>
+    <string name="settings_display_file_size_title">Показувати розмір файлу</string>
+
+        <!-- FileManagerViewModel -->
+    <string name="file_manager_vm_cache_cleared">Очищено %1$d тимчасових файлів з кешу.</string>
+    <string name="file_manager_vm_error_clearing_cache">Помилка очищення кешу: %1$s</string>
+    <string name="file_manager_vm_loading_cached_files">Завантаження кешованих файлів для порівняння…</string>
+    <string name="file_manager_vm_loaded_cached_files">Завантажено %1$d кешованих файлів для порівняння.</string>
+    <string name="file_manager_vm_scanning_filesystem">Запуск сканування файлової системи…</string>
+    <string name="file_manager_vm_found_potential_files">Знайдено %1$d потенційних файлів. Триває аналіз…</string>
+    <string name="file_manager_vm_added_new_apps">Додано %1$d нових програм.</string>
+    <string name="file_manager_vm_updated_apps">Оновлено %1$d програм.</string>
+    <string name="file_manager_vm_deleted_apps">Видалено %1$d програм.</string>
+    <string name="file_manager_vm_app_list_actual">Список програм актуальний.</string>
+    <string name="file_manager_vm_analysis_finished">Аналіз завершено. Знайдено %1$d програм.</string>
+    <string name="file_manager_vm_file_deleted">Файл видалено: %1$s</string>
+    <string name="file_manager_vm_file_not_deleted_from_disk">Не вдалося видалити файл з диска (можливо, він уже був видалений). Запис видалено з бази даних: %1$s</string>
+    <string name="file_manager_vm_error_deleting_file">Помилка видалення файлу: %1$s</string>
+    <string name="file_manager_vm_analysis_progress">Аналіз</string>
+    <string name="file_manager_vm_analysis_summary">Аналіз завершено. Додано: %1$d, Оновлено: %2$d, Помилок: %3$d</string>
+    <string name="file_manager_vm_analysis_finished_prefix">Аналіз завершено. </string>
+    <string name="file_manager_vm_analysis_added">Додано: %1$d</string>
+    <string name="file_manager_vm_analysis_updated">Оновлено: %1$d</string>
+    <string name="file_manager_vm_analysis_errors">Помилок: %1$d</string>
+    <string name="file_manager_vm_analysis_skipped">Пропущено: %1$d</string>
+
+    <string name="file_manager_vm_error_invalid_zip">Помилка: Неправильний формат ZIP-архіву: %1$s</string>
+    <string name="file_manager_vm_error_reading_zip">Помилка: Не вдалося прочитати архів %1$s. Можливо, він пошкоджений або не повністю завантажений.</string>
+
+    <!-- InstallConfirmationDialog + -->
+    <string name="install_confirmation_warning">Попередження</string>
+    <string name="install_confirmation_title">Підтвердження встановлення</string>
+    <string name="install_confirmation_file">Файл: %1$s
+</string>
+    <string name="install_confirmation_format">Формат: %1$s
+</string>
+    <string name="install_confirmation_target_sdk">Цільовий SDK (швидкий): %1$s
+</string>
+    <string name="install_confirmation_min_sdk">Мінімальний SDK (маніфест): %1$s
+</string>
+    <string name="install_confirmation_target_sdk_from_manifest">Цільовий SDK (маніфест): %1$s
+</string>
+    <string name="install_confirmation_fallback_parser">
+(Використано альтернативний парсер)
+</string>
+    <string name="install_confirmation_wsl_warning">
+
+Це циферблат старого формату (WSL). Його встановлення, швидше за все, не вдасться на новіших версіях Wear OS. Все одно продовжити?</string>
+    <string name="install_confirmation_continue_button">Продовжити</string>
+    <string name="install_confirmation_install_button">Встановити</string>
+    <string name="install_confirmation_cancel_button">Скасувати</string>
+
+    <!-- ApkSelectionDialog + -->
+    <string name="apk_selection_title">Виберіть APK для встановлення</string>
+    <string name="apk_selection_cancel_button">Скасувати</string>
+        <string name="apk_selection_install_button">Встановити</string>
+    
+        <string name="settings_watch_client_title">Клієнт для годинника</string>
+    <string name="settings_companion_checking">Перевірка додатка...</string>
+    <string name="settings_companion_found">Додаток-компаньйон знайдено. Ви можете спробувати оновити APK, використовуючи стандартний спосіб, запропонований WearLoad.</string>
+    <string name="settings_companion_update_button">Оновити WearLoad</string>
+    <string name="settings_companion_not_found">Додаток-компаньйон не знайдено у списку встановлених додатків.</string>
+        <string name="adb_install_description">Використовуйте ADB для встановлення, оновлення або надання дозволів. Це альтернативний, більш просунутий спосіб, але він знаходиться на стадії тестування!</string>
+        <string name="adb_alternative_button">Альтернатива (ADB)</string>
+        <string name="save_apk_description">Збережіть APK-файл компаньйона в пам\'ять телефону, щоб встановити його будь-яким іншим способом.</string>
+        <string name="youtube_link_text">↪ YouTube</string>
+            <string name="expand_button_content_description">Розгорнути</string>
+        
+            <!-- AdbScreen -->
+            <string name="adb_settings_title">Налаштування через ADB</string>
+            <string name="exit_button_description">Вихід</string>
+            <string name="adb_connection_title">Підключення через ADB</string>
+            <string name="adb_connection_description">Ця функція дозволяє встановлювати програми (.apk) безпосередньо на годинник через Wi-Fi за допомогою бездротової налагодження.</string>
+            <string name="new_connection_instruction">Якщо ви підключаєтеся до цього пристрою вперше, виберіть \'Нове підключення\'. Вам потрібно буде увімкнути \'Бездротову налагодження\' в меню розробника на годиннику та слідувати інструкціям.</string>
+            <string name="new_connection_button">Нове підключення (Сполучення)</string>
+            <string name="direct_connection_instruction">Якщо ви вже створювали пару раніше або хочете підключитися вручну, виберіть \'Пряме підключення\'. Переконайтеся, що \'Бездротова налагодження\' на годиннику увімкнена.</string>
+            <string name="direct_connection_button">Пряме підключення</string>
+            <string name="pairing_step_1_title">Крок 1: Сполучення</string>
+            <string name="pairing_step_1_instruction">Введіть IP-адресу та порт, які ви бачите на екрані годинника. Ви можете натиснути \'Сканувати\', щоб знайти їх автоматично.</string>
+            <string name="ip_address_label">IP-адреса</string>
+            <string name="port_label">Порт</string>
+            <string name="scan_for_pairing_button">Сканувати для сполучення</string>
+            <string name="enter_pairing_code_instruction">Після сканування або ручного введення введіть 6-значний код сполучення з екрана годинника.</string>
+            <string name="pairing_code_label">Код сполучення</string>
+            <string name="perform_pairing_button">Виконати сполучення</string>
+            <string name="connection_step_2_title">Крок 2: Підключення</string>
+            <string name="connection_step_2_instruction_1">Тепер потрібно підключитися. Якщо ви щойно створили пару, IP-адреса, швидше за все, та сама, але порт змінився.</string>
+            <string name="connection_step_2_instruction_2">На годиннику в меню \"Бездротова налагодження\" під перемикачем ви побачите IP-адресу та порт для підключення. Введіть їх нижче.</string>
+            <string name="connect_button">Підключити</string>
+            <string name="install_step_3_title">Крок 3: Встановлення та налаштування</string>
+            <string name="install_step_3_instruction_1">Зараз ми автоматично встановимо клієнт на годинник і надамо йому необхідні дозволи. Просто натисніть кнопку нижче.</string>
+            <string name="installation_progress_text">Триває встановлення: </string>
+            <string name="install_step_3_instruction_2">Натисніть кнопку нижче, щоб почати.</string>
+            <string name="install_and_setup_button">Встановити та налаштувати</string>
+            <string name="setup_finished_title">Налаштування завершено!</string>
+            <string name="setup_finished_description">Тепер ви можете використовувати клієнт на годиннику для встановлення програм.</string>
+                <string name="finish_button">Завершити</string>
+            
+                <!-- AdbViewModel -->
+                <string name="pairing_success_message">Сполучення успішне! Тепер введіть порт для підключення.</string>
+                <string name="pairing_error_message">Помилка сполучення. Перевірте дані, код і повторіть. Можливо, вичерпано час очікування.</string>
+                <string name="ip_port_not_specified_error">IP-адреса або порт не вказано.</string>
+                <string name="connecting_to_device_message">Підключення до %1$s:%2$d...</string>
+                <string name="connection_stable_message">З\'єднання стабільне. Перехід до встановлення.</string>
+                <string name="connection_error_timeout_message">Помилка підключення. Перевірте IP, порт і доступність пристрою. Можливо, вичерпано час очікування.</string>
+                <string name="connection_error_pairing_required">Помилка підключення: потрібне сполучення. Будь ласка, поверніться до попереднього кроку та виберіть \'Нове підключення (Сполучення)\'.</string>
+                <string name="connection_error_generic">Помилка підключення: %1$s. Перевірте IP, порт і доступність пристрою.</string>
+                <string name="installation_start_message">Початок встановлення...</string>
+                <string name="installation_retry_message">Повторна спроба встановлення (%1$d/%2$d)...</string>
+                <string name="reconnect_failed_message">Не вдалося перепідключитися для встановлення.</string>
+                <string name="reconnecting_for_install_message">Перепідключення для встановлення...</string>
+                <string name="reconnect_success_continue_install_message">Перепідключення успішне. Продовження встановлення...</string>
+                <string name="installation_error_retry_message">Помилка встановлення. Повторна спроба через 2 секунди...</string>
+                <string name="installation_error_generic">Помилка встановлення: %1$s.</string>
+                <string name="installation_complete_granting_permissions_message">Встановлення завершено. Надання дозволів...</string>
+                <string name="grant_permission_error_message">Помилка надання дозволів: %1$s.</string>
+                <string name="permission_granted_checking_message">Дозвіл на встановлення надано. Перевірка...</string>
+                <string name="permission_check_timeout_message">Таймаут під час перевірки дозволу на встановлення. Можливо, пристрій не відповідає.</string>
+                <string name="all_permissions_granted_setup_complete_message">Усі дозволи надано та перевірено. Налаштування завершено!</string>
+                <string name="permission_not_confirmed_message">Дозвіл на встановлення не підтверджено після надання.</string>
+                    <string name="critical_error_message">Критична помилка: %1$s</string>
+                    <string name="unknown_error_message">Невідома помилка.</string>
+                        <string name="timeout_operation_message">Таймаут операції.</string>
+                    
+                        <!-- Generic labels -->
+                        <string name="label_size_with_colon">Розмір: </string>
+                        <string name="label_downloaded">Завантажено</string>
+
+                        <!-- SettingsScreen new display options -->
+                        <string name="settings_display_version_title">Показувати версію</string>
+                        <string name="settings_display_package_name_title">Показувати назву пакету</string>
+                        <string name="settings_display_date_time_title">Показувати дату та час</string>
+                        <string name="settings_display_label_title">Показувати мітку (Назва)</string>
+
+                        <!-- DataLayerListenerService -->
+                        <string name="error_prefix">Помилка: </string>
+                        <string name="success_prefix">Успіх: </string>
+                        <string name="mediastore_create_error">Не вдалося створити новий запис MediaStore.</string>
+                        <string name="output_stream_error">Не вдалося отримати вихідний потік.</string>
+                        <string name="error_details_prefix"> (Деталі: </string>
+                        <string name="error_details_suffix">)</string>
+                    </resources>

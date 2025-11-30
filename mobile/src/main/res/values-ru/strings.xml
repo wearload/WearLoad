@@ -1,0 +1,253 @@
+<resources>
+    <!-- AppListItem + -->
+    <string name="app_list_item_delete_button">Удалить</string>
+    <string name="app_list_item_download_button">Скачать</string>
+
+    <!-- MainScreen + -->
+    <string name="app_name">WearLoad</string>
+    <string name="wear_installer_title">WearLoad</string>
+    <string name="installed_tab">Установленные</string>
+    <string name="files_tab">Файлы</string>
+    <string name="select_file_button">Выбрать файл</string>
+    <string name="refresh_list_button">Обновить список</string>
+    <string name="app_list_empty">Список приложений пуст.</string>
+    <string name="label_installed">Установлено</string>
+    <string name="label_version">Версия</string>
+
+    <!-- SettingsScreen + -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_interface_title">Интерфейс</string>
+    <string name="settings_decrease_font_size_button">-</string>
+    <string name="settings_increase_font_size_button">+</string>
+    <string name="back_button_content_description">Назад</string>
+    <string name="font_size_text">Размер шрифта</string>
+    <string name="settings_logs_on_off_title">Показывать логи на главном экране</string>
+    <string name="useful_links_title">Полезные ссылки</string>
+    <string name="fourpda_thread_link_text">↪ 4PDA.</string>
+    <string name="xda_thread_link_text">↪ XDA.</string>
+    <string name="settings_licenses_title">Лицензионные соглашения</string>
+    <string name="settings_licenses_content">Программа предоставляется «как есть» без гарантий. Автор не несёт ответственности за любой ущерб, возникший при использовании или невозможности использования программы.</string>
+    <string name="settings_buy_coffee_title">На кофе</string>
+    <string name="settings_paypal_button">PayPal</string>
+    <string name="settings_version_info">Версия %1$s (%2$d)</string>
+    <string name="friends_link_text">Keddnyo GitHub</string>
+
+    <!-- FileProcessor + -->
+    <string name="file_processor_cant_get_package_name">Не удалось получить имя пакета из APK.</string>
+    <string name="file_processor_cant_check_file">Не удалось проверить файл, отправка прервана.</string>
+    <string name="file_processor_error_processing_file">Ошибка обработки файла: %1$s</string>
+    <string name="file_processor_unpacking_archive">Распаковка архива…</string>
+    <string name="file_processor_found_apks">Найдено %1$d APK. Выберите файлы для установки.</string>
+    <string name="file_processor_no_apks_in_archive">В архиве не найдено APK.</string>
+    <string name="file_processor_error_unpacking">Ошибка распаковки: %1$s</string>
+    <string name="file_processor_error_parsing_apk">Ошибка парсинга APK: %1$s</string>
+    <string name="file_processor_error_getting_file_path">Ошибка получения пути к файлу: %1$s</string>
+
+    <!-- MainActivity + -->
+    <string name="main_activity_requesting_manage_external_storage">Запрос разрешения MANAGE_EXTERNAL_STORAGE.</string>
+    <string name="main_activity_no_apk_selected_in_archive">В архиве не выбрано APK.</string>
+    <string name="main_activity_cant_get_package_name">Не удалось получить имя пакета из APK.</string>
+    <string name="main_activity_cant_check_files_from_archive">Не удалось проверить файлы из архива.</string>
+    <string name="main_activity_error_cant_get_package_name_for_sending">Ошибка: Не удалось получить имя пакета для отправки.</string>
+    <string name="main_activity_error_cant_get_path_to_file_for_sending">Ошибка: Не удалось получить путь к файлу для отправки.</string>
+
+    <!-- WearableConnector + -->
+    <string name="wear_connector_registry_received">Получен реестр из %1$d приложений.</string>
+    <string name="wear_connector_error_saving_icon">Ошибка сохранения иконки для %1$s: %2$s</string>
+    <string name="wear_connector_error_processing_card">Ошибка обработки карточки для %1$s: %2$s</string>
+    <string name="wear_connector_unknown_message">Получено неизвестное сообщение: %1$s</string>
+    <string name="wear_connector_no_connected_devices">Нет подключенных устройств.</string>
+    <string name="wear_connector_error_sync_request">Ошибка запроса синхронизации: %1$s</string>
+    <string name="wear_connector_request_delete">Запрос на удаление %1$s…</string>
+    <string name="wear_connector_error_deleting">Ошибка удаления: %1$s</string>
+    <string name="wear_connector_requesting_apk">Запрос APK для %1$s…</string>
+    <string name="wear_connector_apk_request_sent">Запрос APK для %1$s отправлен.</string>
+    <string name="wear_connector_error_requesting_apk">Ошибка запроса APK: %1$s</string>
+    <string name="wear_connector_file_not_found">Файл не найден.</string>
+    <string name="wear_connector_preparing_to_send_file">Подготовка к отправке файла %1$s для пакета %2$s…</string>
+    <string name="wear_connector_error_no_connected_devices">Ошибка: Нет подключенных устройств</string>
+    <string name="wear_connector_adding_file">Добавление файла: %1$s, размер: %2$d</string>
+    <string name="wear_connector_sending_data_item_single_file">Отправка DataItem с 1 файлом…</string>
+    <string name="wear_connector_file_sent_successfully">Файл успешно отправлен.</string>
+    <string name="wear_connector_error_sending">Ошибка отправки: %1$s</string>
+    <string name="wear_connector_no_files_selected">Файлы не выбраны.</string>
+    <string name="wear_connector_preparing_to_send_multiple_files">Подготовка к отправке %1$d файлов для пакета %2$s…</string>
+    <string name="wear_connector_error_getting_file_size">Ошибка: Не удалось получить размер файла %1$s</string>
+    <string name="wear_connector_sending_data_item_multiple_files">Отправка DataItem с %1$d файлами…</string>
+
+    <string name="developer_profile_link_4pda_text">Профиль разработчика 4PDA</string>
+    <string name="developer_profile_link_xda_text">Профиль разработчика XDA</string>
+    <string name="instructions_title">Инструкции</string>
+    <string name="instruction_step_1">1. Установите приложение WearLoad (Watch) на часы.</string>
+    <string name="instruction_step_2">2. При первом запуске на часах нажмите Разрешения и если ваша модель позволит вы увидите диалоговое окно, если нет тогда ADB способ.</string>
+    <string name="instruction_step_2_1">2.1. Команда ADB:</string>
+    <string name="instruction_step_2_1_command">appops set com.serhio.wearload REQUEST_INSTALL_PACKAGES allow</string>
+    <string name="instruction_step_3">3. На телефоне выберите файл (.apk / .apks / .zip).</string>
+    <string name="instruction_step_4">4. Подтвердите установку на часах — всё готово.</string>
+    <string name="open_in_4pda_client">Открыть в 4PDA-клиенте</string>
+    <string name="open_in_browser">Открыть в браузере</string>
+    <string name="about_title">О приложении</string>
+    <string name="about_content">Устанавливать приложения на Wear OS ещё никогда не было так легко =)</string>
+
+    <!-- LogView + -->
+    <string name="wear_installer_logs">WearLoad Logs</string>
+    <string name="copy_button_content_description">Копировать</string>
+    <string name="clear_button_content_description">Очистить</string>
+    <string name="log_is_empty">Журнал пуст</string>
+
+    <!-- FileManagerScreen + -->
+    <string name="file_manager_empty_list">Список пуст, может потребоваться сканирование.</string>
+    <string name="file_manager_select_file">Выбрать</string>
+    <string name="file_manager_delete_file">Удалить</string>
+    <string name="file_manager_delete_confirmation_title">Подтверждение</string>
+    <string name="file_manager_delete_confirmation_message">Вы уверены, что хотите удалить этот файл?</string>
+    <string name="file_manager_button_yes">Да</string>
+    <string name="file_manager_button_no">Нет</string>
+    <string name="file_manager_button_ok">OK</string>
+    <string name="file_manager_open_folder_with">Открыть папку с помощью…</string>
+    <string name="file_manager_no_app_to_open_folder">Не найдено приложение для открытия папки</string>
+    <string name="file_manager_select_file_description">Выбрать файл</string>
+    <string name="file_manager_delete_file_description">Удалить файл</string>
+    <string name="file_manager_share_file_description">Поделиться файлом</string>
+    <string name="file_manager_share_file_with">Поделиться файлом с помощью…</string>
+    <string name="file_manager_error_sharing_file">Ошибка при отправке файла</string>
+    <string name="watch_status_not_installed">Не установлено</string>
+    <string name="watch_status_installed">Установлено</string>
+    <string name="watch_status_update_available">Доступно обновление</string>
+    <string name="settings_display_file_size_title">Показывать размер файла</string>
+    <string name="settings_image_preview_size_title">Размер превью изображений</string>
+    <string name="settings_decrease_image_preview_size_button">-</string>
+    <string name="settings_increase_image_preview_size_button">+</string>
+    <string name="settings_display_version_title">Показывать версию</string>
+    <string name="settings_display_package_name_title">Показывать имя пакета</string>
+    <string name="settings_display_date_time_title">Показывать дату и время</string>
+    <string name="settings_display_label_title">Показывать метку (Название)</string>
+        <!-- FileManagerViewModel -->
+    <string name="file_manager_vm_cache_cleared">Очищено %1$d временных файлов из кеша.</string>
+    <string name="file_manager_vm_error_clearing_cache">Ошибка при очистке кеша: %1$s</string>
+    <string name="file_manager_vm_loading_cached_files">Загрузка кэшированных файлов для сравнения…</string>
+    <string name="file_manager_vm_loaded_cached_files">Загружено %1$d кэшированных файлов для сравнения.</string>
+    <string name="file_manager_vm_scanning_filesystem">Начало сканирования файловой системы…</string>
+    <string name="file_manager_vm_found_potential_files">Найдено %1$d потенциальных файлов. Идет анализ…</string>
+    <string name="file_manager_vm_added_new_apps">Добавлено %1$d новых приложений.</string>
+    <string name="file_manager_vm_updated_apps">Обновлено %1$d приложений.</string>
+    <string name="file_manager_vm_deleted_apps">Удалено %1$d приложений.</string>
+    <string name="file_manager_vm_app_list_actual">Список приложений актуален.</string>
+    <string name="file_manager_vm_analysis_finished">Анализ завершен. Найдено %1$d приложений.</string>
+    <string name="file_manager_vm_file_deleted">Файл удален: %1$s</string>
+    <string name="file_manager_vm_file_not_deleted_from_disk">Не удалось удалить файл с диска (возможно, уже удален). Запись из базы удалена: %1$s</string>
+    <string name="file_manager_vm_error_deleting_file">Ошибка при удалении файла: %1$s</string>
+    <string name="file_manager_vm_analysis_progress">Анализ</string>
+    <string name="file_manager_vm_analysis_summary">Анализ завершен. Добавлено: %1$d, Обновлено: %2$d, Ошибок: %3$d</string>
+    <string name="file_manager_vm_analysis_finished_prefix">Анализ завершен. </string>
+    <string name="file_manager_vm_analysis_added">Добавлено: %1$d</string>
+    <string name="file_manager_vm_analysis_updated">Обновлено: %1$d</string>
+    <string name="file_manager_vm_analysis_errors">Ошибок: %1$d</string>
+    <string name="file_manager_vm_analysis_skipped">Пропущено: %1$d</string>
+
+    <string name="file_manager_vm_error_invalid_zip">Ошибка: Неверный формат ZIP-архива: %1$s</string>
+    <string name="file_manager_vm_error_reading_zip">Ошибка: Не удалось прочитать архив %1$s. Возможно, он поврежден или не полностью загружен.</string>
+
+    <!-- InstallConfirmationDialog + -->
+    <string name="install_confirmation_warning">Предупреждение</string>
+    <string name="install_confirmation_title">Подтверждение установки</string>
+    <string name="install_confirmation_file">Файл: %1$s\n</string>
+    <string name="install_confirmation_format">Формат: %1$s\n</string>
+    <string name="install_confirmation_target_sdk">Target SDK (быстрый): %1$s\n</string>
+    <string name="install_confirmation_min_sdk">Min SDK (манифест): %1$s\n</string>
+    <string name="install_confirmation_target_sdk_from_manifest">Target SDK (манифест): %1$s\n</string>
+    <string name="install_confirmation_fallback_parser">\n(Использован альтернативный парсер)\n</string>
+    <string name="install_confirmation_wsl_warning">\n\nЭто циферблат старого формата (WSL). Его установка, скорее всего, не удастся на новых версиях Wear OS. Все равно продолжить?</string>
+    <string name="install_confirmation_continue_button">Продолжить</string>
+    <string name="install_confirmation_install_button">Установить</string>
+    <string name="install_confirmation_cancel_button">Отмена</string>
+
+    <!-- ApkSelectionDialog + -->
+    <string name="apk_selection_title">Выберите APK для установки</string>
+    <string name="apk_selection_cancel_button">Отмена</string>
+    <string name="apk_selection_install_button">Установить</string>
+
+    <!-- DataLayerListenerService -->
+    <string name="apk_receive_error_missing_data">Ошибка получения APK: отсутствует файл или имя пакета.</string>
+    <string name="apk_receive_success">Файл %1$s.zip сохранен в Загрузки/WearLoad</string>
+    <string name="apk_receive_error_saving">Ошибка сохранения APK: %1$s</string>
+
+    <string name="settings_watch_client_title">Клиент для часов</string>
+    <string name="settings_companion_checking">Проверка приложения...</string>
+    <string name="settings_companion_found">Приложение-компаньон найдено. Вы можете попробовать обновить APK испоьзуя стандартный способ предлогаемый WearLoad.</string>
+    <string name="settings_companion_update_button">Обновить WearLoad</string>
+    <string name="settings_companion_not_found">Приложение-компаньон не удалось найти в списке установленных.</string>
+    <string name="adb_install_description">Используйте ADB для установки, обновления или выдачи разрешений. Это альтернативный, более продвинутый способ, но находится на стадии тестирования!</string>
+    <string name="adb_alternative_button">Альтернатива (ADB)</string>
+    <string name="save_apk_description">Сохраните APK-файл компаньона в память телефона, чтобы установить его любым другим способом.</string>
+    <string name="youtube_link_text">↪ YouTube</string>
+    <string name="expand_button_content_description">Развернуть</string>
+
+    <!-- AdbScreen -->
+    <string name="adb_settings_title">Настройка через ADB</string>
+    <string name="exit_button_description">Выход</string>
+    <string name="adb_connection_title">Подключение через ADB</string>
+    <string name="adb_connection_description">Эта функция позволяет устанавливать приложения (.apk) напрямую на часы по Wi-Fi, используя беспроводную отладку.</string>
+    <string name="new_connection_instruction">Если вы подключаетесь к этому устройству впервые, выберите \'Новое подключение\'. Вам нужно будет активировать \'Беспроводную отладку\' в меню разработчика на часах и следовать инструкциям.</string>
+    <string name="new_connection_button">Новое подключение (Сопряжение)</string>
+    <string name="direct_connection_instruction">Если вы уже выполняли сопряжение ранее или хотите подключиться вручную, выберите \'Прямое подключение\'. Убедитесь, что \'Беспроводная отладка\' на часах включена.</string>
+    <string name="direct_connection_button">Прямое подключение</string>
+    <string name="pairing_step_1_title">Шаг 1: Сопряжение</string>
+    <string name="pairing_step_1_instruction">Введите IP-адрес и порт, которые видите на экране часов. Вы можете нажать \'Сканировать\', чтобы найти их автоматически.</string>
+    <string name="ip_address_label">IP адрес</string>
+    <string name="port_label">Порт</string>
+    <string name="scan_for_pairing_button">Сканировать для сопряжения</string>
+    <string name="enter_pairing_code_instruction">После сканирования или ручного ввода, введите 6-значный код сопряжения с экрана часов.</string>
+    <string name="pairing_code_label">Код сопряжения</string>
+    <string name="perform_pairing_button">Выполнить сопряжение</string>
+    <string name="connection_step_2_title">Шаг 2: Подключение</string>
+    <string name="connection_step_2_instruction_1">Теперь нужно подключиться. Если вы только что выполнили сопряжение, IP-адрес скорее всего тот же, но порт изменился.</string>
+    <string name="connection_step_2_instruction_2">На часах в меню \"Беспроводная отладка\" под переключателем вы увидите IP-адрес и порт для подключения. Введите их ниже.</string>
+    <string name="connect_button">Подключить</string>
+    <string name="install_step_3_title">Шаг 3: Установка и настройка</string>
+    <string name="install_step_3_instruction_1">Сейчас мы автоматически установим клиент на часы и выдадим ему необходимые разрешения. Просто нажмите кнопку ниже.</string>
+    <string name="installation_progress_text">Идет установка: </string>
+    <string name="install_step_3_instruction_2">Нажмите кнопку ниже, чтобы начать.</string>
+    <string name="install_and_setup_button">Установить и настроить</string>
+    <string name="setup_finished_title">Настройка завершена!</string>
+    <string name="setup_finished_description">Теперь вы можете использовать клиент на часах для установки приложений.</string>
+    <string name="finish_button">Завершить</string>
+
+    <!-- AdbViewModel -->
+    <string name="pairing_success_message">Сопряжение успешно! Теперь введите порт для подключения.</string>
+    <string name="pairing_error_message">Ошибка сопряжения. Проверьте данные, код и повторите. Возможно, истек таймаут.</string>
+    <string name="ip_port_not_specified_error">IP-адрес или порт не указаны.</string>
+    <string name="connecting_to_device_message">Подключение к %1$s:%2$d...</string>
+    <string name="connection_stable_message">Соединение стабильно. Переход к установке.</string>
+    <string name="connection_error_timeout_message">Ошибка подключения. Проверьте IP, порт и доступность устройства. Возможно, истек таймаут.</string>
+    <string name="connection_error_pairing_required">Ошибка подключения: требуется сопряжение. Пожалуйста, вернитесь на предыдущий шаг и выберите \'Новое подключение (Сопряжение)\'.</string>
+    <string name="connection_error_generic">Ошибка подключения: %1$s. Проверьте IP, порт и доступность устройства.</string>
+    <string name="installation_start_message">Начало установки...</string>
+    <string name="installation_retry_message">Повторная попытка установки (%1$d/%2$d)...</string>
+    <string name="reconnect_failed_message">Не удалось переподключиться для установки.</string>
+    <string name="reconnecting_for_install_message">Переподключение для установки...</string>
+    <string name="reconnect_success_continue_install_message">Переподключение успешно. Продолжение установки...</string>
+    <string name="installation_error_retry_message">Ошибка установки. Повторная попытка через 2 секунды...</string>
+    <string name="installation_error_generic">Ошибка установки: %1$s.</string>
+    <string name="installation_complete_granting_permissions_message">Установка завершена. Выдача разрешений...</string>
+    <string name="grant_permission_error_message">Ошибка выдачи разрешений: %1$s.</string>
+    <string name="permission_granted_checking_message">Разрешение на установку выдано. Проверка...</string>
+    <string name="permission_check_timeout_message">Таймаут при проверке разрешения на установку. Возможно, устройство не отвечает.</string>
+    <string name="all_permissions_granted_setup_complete_message">Все разрешения выданы и проверены. Настройка завершена!</string>
+    <string name="permission_not_confirmed_message">Разрешение на установку не подтверждено после выдачи.</string>
+    <string name="critical_error_message">Критическая ошибка: %1$s</string>
+    <string name="unknown_error_message">Неизвестная ошибка.</string>
+    <string name="timeout_operation_message">Таймаут операции.</string>
+
+    <!-- Generic labels -->
+    <string name="label_size_with_colon">Размер: </string>
+    <string name="label_downloaded">Скачано</string>
+
+    <!-- DataLayerListenerService -->
+    <string name="error_prefix">Ошибка: </string>
+    <string name="success_prefix">Успех: </string>
+    <string name="mediastore_create_error">Не удалось создать новую запись MediaStore.</string>
+    <string name="output_stream_error">Не удалось получить выходной поток.</string>
+    <string name="error_details_prefix"> (Подробности: </string>
+    <string name="error_details_suffix">)</string>
+</resources>

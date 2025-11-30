@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">WearLoad</string>
+
+    <!-- MainActivity -->
+    <string name="phone_not_connected">Телефон не подключен</string>
+    <string name="connection_error">Ошибка подключения: %1$s</string>
+    <string name="permission_granted">Предоставлено</string>
+    <string name="permission_not_granted">Не предоставлено</string>
+    <string name="permission_status">Разрешение: %1$s</string>
+    <string name="permission_dump_status">DUMP: %1$s</string>
+    <string name="version_info">Версия: %1$s (%2$d)
+</string>
+    <string name="about_app">О приложении</string>
+    <string name="confirm_install">Подтвердить установку</string>
+
+    <!-- WearFileReceiverService -->
+    <string name="wear_service_message_received">Получено сообщение: %1$s</string>
+    <string name="wear_service_sync_started">Начинается полная синхронизация приложений.</string>
+    <string name="wear_service_error_getting_app_list">Ошибка получения списка приложений: %1$s</string>
+    <string name="wear_service_registry_sent">Реестр из %1$d приложений отправлен.</string>
+    <string name="wear_service_error_sending_registry">Ошибка отправки реестра: %1$s</string>
+    <string name="wear_service_error_apk_not_found">Ошибка: APK не найдены в DataItem.</string>
+    <string name="wear_service_error_package_name_not_found">Ошибка: Имя пакета не найдено в DataItem.</string>
+    <string name="wear_service_files_received">Получено %1$d файлов для %2$s. Начинается установка…</string>
+    <string name="wear_service_error_file_not_found">Ошибка: Файл apk_%1$d, его имя или размер не найдены.</string>
+    <string name="wear_service_error_file_count_mismatch">Ошибка: Количество полученных файлов не совпадает с ожидаемым.</string>
+    <string name="wear_service_writing_file">Запись файла: %1$s</string>
+    <string name="wear_service_file_written_successfully">Файл %1$s успешно записан.</string>
+    <string name="wear_service_all_files_transferred">Все файлы переданы в установщик. Ожидание результата…</string>
+    <string name="wear_service_install_error">Ошибка установки: %1$s</string>
+    <string name="wear_service_uninstall_attempt">Попытка удаления пакета: %1$s</string>
+    <string name="wear_service_uninstall_request_sent">Запрос на удаление %1$s отправлен.</string>
+    <string name="wear_service_error_uninstalling">Ошибка при запросе на удаление %1$s: %2$s</string>
+
+    <!-- APK Export -->
+    <string name="wear_service_apk_export_started">Начат экспорт APK для %1$s…</string>
+    <string name="wear_service_apk_export_error_path">Ошибка экспорта: не удалось получить путь к APK для %1$s. Убедитесь, что у приложения есть разрешение DUMP.</string>
+    <string name="wear_service_apk_export_error_copy">Ошибка экспорта: не удалось скопировать APK для %1$s.</string>
+    <string name="wear_service_apk_export_success">APK для %1$s успешно отправлен.</string>
+    <string name="wear_service_apk_export_error_send">Ошибка экспорта: не удалось отправить APK для %1$s.</string>
+
+    <!-- InstallResultReceiver -->
+    <string name="install_receiver_confirmation_required">Требуется подтверждение на часах…</string>
+    <string name="install_receiver_operation_uninstall">Удаление</string>
+    <string name="install_receiver_operation_install">Установка</string>
+    <string name="install_receiver_status_success">%1$s успешно.</string>
+    <string name="install_receiver_status_failure">%1$s не удалось.</string>
+    <string name="install_receiver_status_failure_aborted">%1$s прервано.</string>
+    <string name="install_receiver_status_failure_blocked">%1$s заблокировано.</string>
+    <string name="install_receiver_status_failure_conflict">Конфликт пакетов.</string>
+    <string name="install_receiver_status_failure_incompatible">Приложение несовместимо.</string>
+    <string name="install_receiver_status_failure_invalid">Неверный APK.</string>
+    <string name="install_receiver_status_failure_storage">Недостаточно места.</string>
+    <string name="install_receiver_status_unknown_error">Неизвестная ошибка. Код: %1$d</string>
+    <string name="install_receiver_error_sending_result">Не удалось отправить результат на телефон</string>
+    <string name="install_receiver_sending_message">Отправка сообщения на телефон: %1$s</string>
+    <string name="install_receiver_error_sending_message">Не удалось отправить сообщение на телефон по пути %1$s</string>
+    <string name="install_receiver_tap_to_confirm">Нажмите для подтверждения</string>
+</resources>

@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">WearLoad</string>
+
+    <!-- MainActivity + -->
+    <string name="phone_not_connected">Telefon niepodłączony</string>
+    <string name="connection_error">Błąd połączenia: %1$s</string>
+    <string name="permission_granted">Przyznano</string>
+    <string name="permission_not_granted">Nie przyznano</string>
+    <string name="permission_status">Uprawnienie: %1$s</string>
+    <string name="permission_dump_status">Uprawnienie DUMP: %1$s</string>
+    <string name="version_info">Wersja: %1$s (%2$d)
+</string>
+    <string name="about_app">O aplikacji</string>
+    <string name="confirm_install">Potwierdź instalację</string>
+
+    <!-- WearFileReceiverService + -->
+    <string name="wear_service_message_received">Odebrano wiadomość: %1$s</string>
+    <string name="wear_service_sync_started">Rozpoczynanie pełnej synchronizacji aplikacji.</string>
+    <string name="wear_service_error_getting_app_list">Błąd podczas pobierania listy aplikacji: %1$s</string>
+    <string name="wear_service_registry_sent">Wysłano rejestr %1$d aplikacji.</string>
+    <string name="wear_service_error_sending_registry">Błąd podczas wysyłania rejestru: %1$s</string>
+    <string name="wear_service_error_apk_not_found">Błąd: Nie znaleziono plików APK w DataItem.</string>
+    <string name="wear_service_error_package_name_not_found">Błąd: Nie znaleziono nazwy pakietu w DataItem.</string>
+    <string name="wear_service_files_received">Odebrano %1$d plików dla %2$s. Rozpoczynanie instalacji…</string>
+    <string name="wear_service_error_file_not_found">Błąd: Nie znaleziono pliku apk_%1$d, jego nazwy lub rozmiaru.</string>
+    <string name="wear_service_error_file_count_mismatch">Błąd: Otrzymana liczba plików nie zgadza się z oczekiwaną.</string>
+    <string name="wear_service_writing_file">Zapisywanie pliku: %1$s</string>
+    <string name="wear_service_file_written_successfully">Plik %1$s został pomyślnie zapisany.</string>
+    <string name="wear_service_all_files_transferred">Wszystkie pliki przekazane do instalatora. Oczekiwanie na wynik…</string>
+    <string name="wear_service_install_error">Błąd instalacji: %1$s</string>
+    <string name="wear_service_uninstall_attempt">Próba odinstalowania pakietu: %1$s</string>
+    <string name="wear_service_uninstall_request_sent">Wysłano żądanie odinstalowania dla %1$s.</string>
+    <string name="wear_service_error_uninstalling">Błąd podczas żądania odinstalowania dla %1$s: %2$s</string>
+
+    <!-- APK Export -->
+    <string name="wear_service_apk_export_started">Rozpoczęto eksport APK dla %1$s…</string>
+    <string name="wear_service_apk_export_error_path">Błąd eksportu: Nie można uzyskać ścieżki APK dla %1$s. Upewnij się, że aplikacja ma uprawnienie DUMP.</string>
+    <string name="wear_service_apk_export_error_copy">Błąd eksportu: Nie można skopiować APK dla %1$s.</string>
+    <string name="wear_service_apk_export_success">APK dla %1$s wysłany pomyślnie.</string>
+    <string name="wear_service_apk_export_error_send">Błąd eksportu: Nie można wysłać APK dla %1$s.</string>
+
+    <!-- InstallResultReceiver + -->
+    <string name="install_receiver_confirmation_required">Wymagane potwierdzenie na zegarku…</string>
+    <string name="install_receiver_operation_uninstall">Odinstaluj</string>
+    <string name="install_receiver_operation_install">Zainstaluj</string>
+    <string name="install_receiver_status_success">%1$s pomyślnie.</string>
+    <string name="install_receiver_status_failure">%1$s nie powiodło się.</string>
+    <string name="install_receiver_status_failure_aborted">%1$s przerwano.</string>
+    <string name="install_receiver_status_failure_blocked">%1$s zablokowano.</string>
+    <string name="install_receiver_status_failure_conflict">Konflikt pakietów.</string>
+    <string name="install_receiver_status_failure_incompatible">Aplikacja niekompatybilna.</string>
+    <string name="install_receiver_status_failure_invalid">Nieprawidłowy plik APK.</string>
+    <string name="install_receiver_status_failure_storage">Za mało miejsca.</string>
+    <string name="install_receiver_status_unknown_error">Nieznany błąd. Kod: %1$d</string>
+    <string name="install_receiver_error_sending_result">Nie udało się wysłać wyniku do telefonu</string>
+    <string name="install_receiver_sending_message">Wysyłanie wiadomości do telefonu: %1$s</string>
+    <string name="install_receiver_error_sending_message">Nie udało się wysłać wiadomości do telefonu na ścieżce %1$s</string>
+    <string name="install_receiver_tap_to_confirm">Dotknij, aby potwierdzić</string>
+</resources>
