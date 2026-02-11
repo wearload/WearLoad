@@ -159,6 +159,8 @@ class MainActivity : ComponentActivity() {
         
         FirebaseCrashlytics.getInstance().log("MainActivity: onCreate finished") // Логирование окончания
 
+        handleIncomingIntent(intent)
+
         setContent {
             val appList by mainViewModel.appList.collectAsStateWithLifecycle()
             val transferInProgress by wearableConnector.transferInProgress.collectAsStateWithLifecycle()
@@ -304,6 +306,46 @@ class MainActivity : ComponentActivity() {
                     }
                 }
             }
+        }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        handleIncomingIntent(intent)
+    }
+
+    private fun handleIncomingIntent(intent: Intent) {
+        val uris = when (intent.action) {
+            Intent.ACTION_SEND -> {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                    intent.getParcelableExtra(Intent.EXTRA_STREAM, Uri::class.java)
+                } else {
+                    @Suppress("DEPRECATION")
+                    intent.getParcelableExtra(Intent.EXTRA_STREAM)
+                }?.let { listOf(it) }
+            }
+            Intent.ACTION_SEND_MULTIPLE -> {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                    intent.getParcelableArrayListExtra(Intent.EXTRA_STREAM, Uri::class.java)
+                } else {
+                    @Suppress("DEPRECATION")
+                    intent.getParcelableArrayListExtra(Intent.EXTRA_STREAM)
+                }
+            }
+            else -> null
+        } ?: return
+
+        Log.d(TAG, "handleIncomingIntent: received ${uris.size} URI(s) via ${intent.action}")
+        lifecycleScope.launch {
+            fileProcessor.handleFileSelection(
+                uris = uris,
+                onSingleFile = { apkDetails -> apkDetailsToShow = apkDetails },
+                onApkArchive = { apks ->
+                    extractedApks.value = apks
+                    showApkSelectionDialog.value = true
+                },
+                onMultipleFiles = { apkDetails -> apkDetailsToShow = apkDetails }
+            )
         }
     }
 
